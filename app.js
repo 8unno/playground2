@@ -2461,6 +2461,7 @@ async function resetTaskToTodo(taskId) {
   const task = state.tasks.find(t => t.id === taskId);
   if (!task) return;
   task.status = 'todo';
+  task.completedDate = '';
   task.proofDataUrl = '';
   task.proofMediaType = '';
   task.proofNote = '';
@@ -2736,6 +2737,7 @@ async function handleOwnerAcceptTask() {
   });
 
   task.status = 'approved';
+  task.completedDate = getLocalDateKey();
   task.proofDataUrl = '';
   task.proofMediaType = '';
 
@@ -2749,6 +2751,12 @@ async function handleOwnerAcceptTask() {
   closeModal('reviewTaskModal');
   await saveState();
   showToast(t(`Approved! +${awarded} ${brandName} awarded to ${getDisplayUserName()} 🎉`, `¡Aprobada! +${awarded} ${brandName} para ${getDisplayUserName()} 🎉`));
+}
+
+function isTaskCompletedToday(task) {
+  if (!task || task.status !== 'approved') return false;
+  if (!task.repeatable) return true;
+  return task.completedDate === getLocalDateKey();
 }
 
 async function handleOwnerRejectTask() {
@@ -3360,6 +3368,9 @@ function renderPresenceAndChat() {
 function renderTaskCard(task, compact = false) {
   const status = task.status || 'todo';
   const isExample = Boolean(task.isPlaceholder);
+  const completedToday = isTaskCompletedToday(task);
+  const isDailyReadyToday = status === 'approved' && task.repeatable && !completedToday;
+  const showAsDone = status === 'approved' && (!task.repeatable || completedToday);
   const displayTitle = localizeDynamicText(task.title);
   const displayHint = localizeDynamicText(task.proofHint);
   const roleLabel = getAnimalRoleLabel(currentAnimal);
@@ -3380,7 +3391,7 @@ function renderTaskCard(task, compact = false) {
   let statusChip = '';
   let actionControl = '';
 
-  if (status === 'todo') {
+  if (status === 'todo' || isDailyReadyToday) {
     statusChip = `<span class="text-[11px] font-bold themed-highlight-text">+${task.points} pts</span>`;
     if (isOwnerMode) {
       actionControl = `<span class="text-[11px] font-bold px-2.5 py-1 rounded-full surface-soft opacity-75">${t(`Waiting on ${roleLabel}`, `Esperando a ${roleLabel}`)}</span>`;
@@ -3405,7 +3416,7 @@ function renderTaskCard(task, compact = false) {
       actionControl = `<span class="text-[11px] font-bold opacity-75 px-2.5 py-1 rounded-full surface-soft">${t('Sent to Owner', 'Enviada al Dueño')}</span>`;
     }
   } else if (status === 'approved') {
-    statusChip = `<span class="text-[11px] font-bold text-[#5EB589]">✓ ${t('Approved', 'Aprobada')} (+${task.points})</span>`;
+    statusChip = `<span class="text-[11px] font-bold text-[#5EB589]">✓ ${t('Done today • Until tomorrow', 'Hecho hoy • Hasta mañana')}</span>`;
     if (isOwnerMode && task.repeatable) {
       actionControl = `
         <button type="button" onclick="resetTaskToTodo(${task.id})"
@@ -3429,13 +3440,13 @@ function renderTaskCard(task, compact = false) {
   }
 
   return `
-    <div class="surface-card rounded-[22px] p-3.5 flex items-center justify-between gap-2.5 ${status === 'approved' ? 'opacity-80' : ''}">
+    <div class="surface-card rounded-[22px] p-3.5 flex items-center justify-between gap-2.5 ${showAsDone ? 'opacity-80' : ''}">
       <div class="flex items-center gap-3 min-w-0">
         <div class="w-10 h-10 rounded-full surface-soft flex items-center justify-center text-lg shrink-0">
           ${escapeHtml(task.emoji)}
         </div>
         <div class="min-w-0">
-          <div class="font-bold text-sm leading-snug truncate ${status === 'approved' ? 'line-through opacity-75' : ''}">
+          <div class="font-bold text-sm leading-snug truncate ${showAsDone ? 'line-through opacity-75' : ''}">
             ${escapeHtml(displayTitle)}
           </div>
           <div class="flex items-center flex-wrap gap-1.5 mt-1">
