@@ -23,7 +23,6 @@ const ANIMAL_THEMES = {
     brandPrefix: 'Bunny',
     brandName: 'BunnyPoints',
     kaomoji: 'Ი⑅𐑼',
-    emoji: '🐰',
     treatEmoji: '🥕',
     codeExample: 'BUNNY-1234',
     palette: 'bunny-cotton',
@@ -44,7 +43,6 @@ const ANIMAL_THEMES = {
     brandPrefix: 'Puppy',
     brandName: 'PuppyPoints',
     kaomoji: '૮ • ﻌ - ა',
-    emoji: '🐶',
     treatEmoji: '🦴',
     codeExample: 'PUPPY-1234',
     palette: 'puppy-caramel',
@@ -65,7 +63,6 @@ const ANIMAL_THEMES = {
     brandPrefix: 'Fawn',
     brandName: 'FawnPoints',
     kaomoji: '૮ ․ ․ ྀིა',
-    emoji: '🦌',
     treatEmoji: '🌿',
     codeExample: 'FAWN-1234',
     palette: 'fawn-moss',
@@ -86,7 +83,6 @@ const ANIMAL_THEMES = {
     brandPrefix: 'Cub',
     brandName: 'CubPoints',
     kaomoji: 'ʕ•ᴥ•ʔ',
-    emoji: '🐻',
     treatEmoji: '🍯',
     codeExample: 'CUB-1234',
     palette: 'cub-honey',
@@ -107,7 +103,6 @@ const ANIMAL_THEMES = {
     brandPrefix: 'Wolf',
     brandName: 'WolfPoints',
     kaomoji: 'ฅ^•ﻌ•^ฅ',
-    emoji: '🐺',
     treatEmoji: '🌲',
     codeExample: 'WOLF-1234',
     palette: 'wolf-forest',
@@ -151,10 +146,18 @@ const I18N = {
     navHome: 'Home',
     navTasks: 'Tasks',
     navChat: 'Chat',
+    navArticles: 'Articles',
+    editMessage: 'Edit message',
+    messageSeen: 'Seen',
+    editedLabel: 'Edited',
     navShop: 'Shop',
     navSettings: 'Settings',
+    articlesForDominants: 'For dominants',
+    articlesForSubmissives: 'For submissives',
+    todayArticle: "Today's article",
     activeSpace: 'Active Space',
-    copyBtn: 'Copy 📋',
+    donationMessage: 'Enjoying the space? Consider helping me out (｡•̀ᴗ-)✧',
+    copyBtn: 'Copy',
     homeHint: 'Complete tasks & redeem treats ₊˚⊹ᰔ',
     addTaskBtn: '+ Add Task',
     seeAll: 'See all',
@@ -165,7 +168,7 @@ const I18N = {
     underRevision: 'Under Revision',
     clearChat: 'Clear chat',
     chatPlaceholder: 'Write a cute message...',
-    sendBtn: 'Send ❤︎',
+    sendBtn: 'Send',
     ledgerSubtitle: 'Every step, treat & reward logged',
     logEntryBtn: '+ Log Entry',
     clearHistoryBtn: 'Clear activity history',
@@ -174,7 +177,7 @@ const I18N = {
     availableBalance: 'Available Balance',
     settingsTitle: 'Settings ⋆˙⟡',
     settingsSubtitle: 'Shared space, notifications, Owner Mode & theme',
-    pushSoundAlerts: 'Push & Sound Alerts 🔔',
+    pushSoundAlerts: 'Push & Sound Alerts',
     enableAlertsBtn: 'Enable Alerts',
     notifyWhen: 'Notify this device when:',
     prefNewTasks: 'New tasks added',
@@ -182,24 +185,24 @@ const I18N = {
     prefRedeems: 'Shop redeems',
     prefChat: 'New Chat messages',
     autoCompressed: 'Auto-compressed for fast cloud sync',
-    uploadBtn: '📷 Upload',
-    yourLocalTimeTitle: 'Your local time 🌍',
+    uploadBtn: 'Upload',
+    yourLocalTimeTitle: 'Your local time',
     yourLocalTimeDesc: 'Optional: let your partner see your current local time.',
     countryPlaceholder: 'Country (optional)',
     cityPlaceholder: 'City (optional)',
     saveTimeZoneBtn: 'Save time zone',
     sharedSpaceCode: 'Shared Space Code',
     shareInviteDesc: 'Share your invite link or Room Code so your partner connects to this exact space.',
-    copyInviteBtn: '🔗 Copy Invite Link',
-    leaveSpaceBtn: '🚪 Switch / Leave Space',
-    ownerControlsTitle: 'Owner Controls & Names ♕',
+    copyInviteBtn: 'Copy Invite Link',
+    leaveSpaceBtn: 'Switch / Leave Space',
+    ownerControlsTitle: 'Owner Controls & Names',
     ownerOnlyBadge: 'Owner Only',
     ownerGreetingLabel: 'Owner Title (Greeting Name)',
     egOwner: 'e.g. Owner',
     ownerSubtitleLabel: 'Owner Subtitle',
     egCaretaker: 'e.g. Caretaker',
     ownerPinLabel: '4-Digit Owner PIN',
-    saveSettingsBtn: 'Save Space Settings 🐾',
+    saveSettingsBtn: 'Save Space Settings',
     dayNightMode: 'Day / Night Mode',
     switchDayNightBtn: 'Switch Day/Night',
     resetSpaceTitle: 'Reset Space Data',
@@ -220,34 +223,34 @@ const I18N = {
     egTask: 'e.g. Lunch or Paint a bit',
     rewardPtsLabel: 'Reward (+ pts)',
     penaltyPtsLabel: 'Penalty if Rejected (pts)',
-    scheduledTimeLabel: 'Scheduled Time (Optional) ⏰',
+    scheduledTimeLabel: 'Scheduled Time (Optional)',
     clearTimeBtn: 'Clear time',
-    requireProofLabel: 'Require Proof? 📷',
+    requireProofLabel: 'Require Proof?',
     whatProofLabel: 'What proof is needed?',
     egProof: 'e.g. Photo / Screenshot or 5 sec video',
-    repeatableLabel: 'Daily / Repeatable Habit 🔄',
+    repeatableLabel: 'Daily / Repeatable Habit',
     repeatableDesc: 'Easily reset task after approval',
-    attachProofTitle: 'Attach Proof 📷✨',
+    attachProofTitle: 'Attach Proof',
     selectMediaLabel: 'Select Photo or Short Video (max ~5 sec)',
     tapChooseMedia: 'Tap to choose photo or short video',
     mediaHint: 'Images auto-compress • Keep videos short (3–5s)',
     optionalNoteLabel: 'Optional Note for Owner',
-    sendReviewBtn: 'Send for Owner Review ⏳',
-    reviewSubmissionTitle: 'Review Task Submission ♕',
-    noAttachmentNotice: '✨ No attachment required for this task',
+    sendReviewBtn: 'Send for Owner Review',
+    reviewSubmissionTitle: 'Review Task Submission',
+    noAttachmentNotice: 'No attachment required for this task',
     tapZoomHint: 'Tap photo to view full screen',
     acceptRewardLabel: 'Accept Reward (+ pts)',
     rejectPenaltyLabel: 'Reject Penalty (- pts)',
     rejectBtn: '✕ Reject',
     acceptAwardBtn: '✓ Accept & Award',
-    unlockOwnerTitle: 'Unlock Owner Mode 🔐',
-    enterOwnerBtn: 'Enter Owner Mode ♕',
-    notificationsTitle: 'Notifications 🔔',
+    unlockOwnerTitle: 'Unlock Owner Mode',
+    enterOwnerBtn: 'Enter Owner Mode',
+    notificationsTitle: 'Notifications',
     clearBtn: 'Clear',
     resetModalDesc: 'This will set the balance back to 0 and restore default tasks & rewards for this space.',
     cancelBtn: 'Cancel',
     yesResetBtn: 'Yes, Reset',
-    confirmBtn: 'Confirm ✨',
+    confirmBtn: 'Confirm',
     subTabRewards: 'Rewards',
     subTabPunishments: 'Punishments',
     palettes: {
@@ -278,10 +281,18 @@ const I18N = {
     navHome: 'Inicio',
     navTasks: 'Tareas',
     navChat: 'Chat',
+    navArticles: 'Artículos',
+    editMessage: 'Editar mensaje',
+    messageSeen: 'Visto',
+    editedLabel: 'Editado',
     navShop: 'Tienda',
     navSettings: 'Configuración',
+    articlesForDominants: 'Para dominantes',
+    articlesForSubmissives: 'Para sumisos/as',
+    todayArticle: 'Artículo de hoy',
     activeSpace: 'Espacio activo',
-    copyBtn: 'Copiar 📋',
+    donationMessage: '¿Te gusta este espacio? Podés ayudarme a mantenerlo (｡•̀ᴗ-)✧',
+    copyBtn: 'Copiar',
     homeHint: 'Completá tareas y canjeá premios ₊˚⊹ᰔ',
     addTaskBtn: '+ Agregar tarea',
     seeAll: 'Ver todo',
@@ -292,7 +303,7 @@ const I18N = {
     underRevision: 'En revisión',
     clearChat: 'Borrar chat',
     chatPlaceholder: 'Escribí un mensaje...',
-    sendBtn: 'Enviar ❤︎',
+    sendBtn: 'Enviar',
     ledgerSubtitle: 'Cada paso, premio y recompensa registrado',
     logEntryBtn: '+ Registrar movimiento',
     clearHistoryBtn: 'Borrar historial de actividad',
@@ -301,7 +312,7 @@ const I18N = {
     availableBalance: 'Saldo disponible',
     settingsTitle: 'Configuración ⋆˙⟡',
     settingsSubtitle: 'Espacio compartido, notificaciones, Modo Dueño y tema',
-    pushSoundAlerts: 'Avisos push y sonido 🔔',
+    pushSoundAlerts: 'Avisos push y sonido',
     enableAlertsBtn: 'Activar avisos',
     notifyWhen: 'Avisarme en este dispositivo cuando:',
     prefNewTasks: 'Se agreguen tareas',
@@ -309,24 +320,24 @@ const I18N = {
     prefRedeems: 'Canjes de la tienda',
     prefChat: 'Nuevos mensajes del chat',
     autoCompressed: 'Se comprime automáticamente para sincronizar rápido',
-    uploadBtn: '📷 Subir',
-    yourLocalTimeTitle: 'Tu hora local 🌍',
+    uploadBtn: 'Subir',
+    yourLocalTimeTitle: 'Tu hora local',
     yourLocalTimeDesc: 'Opcional: permite que tu pareja vea tu hora local.',
     countryPlaceholder: 'País (opcional)',
     cityPlaceholder: 'Ciudad (opcional)',
     saveTimeZoneBtn: 'Guardar zona horaria',
     sharedSpaceCode: 'Código del espacio compartido',
     shareInviteDesc: 'Compartí tu enlace de invitación o código para que tu pareja se conecte a este espacio.',
-    copyInviteBtn: '🔗 Copiar enlace de invitación',
-    leaveSpaceBtn: '🚪 Cambiar / salir del espacio',
-    ownerControlsTitle: 'Controles y nombres del Dueño ♕',
+    copyInviteBtn: 'Copiar enlace de invitación',
+    leaveSpaceBtn: 'Cambiar / salir del espacio',
+    ownerControlsTitle: 'Controles y nombres del Dueño',
     ownerOnlyBadge: 'Solo Dueño',
     ownerGreetingLabel: 'Nombre del Dueño (saludo)',
     egOwner: 'ej. Dueño',
     ownerSubtitleLabel: 'Subtítulo del Dueño',
     egCaretaker: 'ej. Cuidador',
     ownerPinLabel: 'PIN de 4 dígitos del Dueño',
-    saveSettingsBtn: 'Guardar configuración 🐾',
+    saveSettingsBtn: 'Guardar configuración',
     dayNightMode: 'Modo Día / Noche',
     switchDayNightBtn: 'Cambiar Día/Noche',
     resetSpaceTitle: 'Restablecer datos del espacio',
@@ -347,34 +358,34 @@ const I18N = {
     egTask: 'ej. Almorzar o dibujar un rato',
     rewardPtsLabel: 'Recompensa (+ puntos)',
     penaltyPtsLabel: 'Penalización si se rechaza (puntos)',
-    scheduledTimeLabel: 'Hora programada (opcional) ⏰',
+    scheduledTimeLabel: 'Hora programada (opcional)',
     clearTimeBtn: 'Borrar hora',
-    requireProofLabel: '¿Requiere prueba? 📷',
+    requireProofLabel: '¿Requiere prueba?',
     whatProofLabel: '¿Qué prueba se necesita?',
     egProof: 'ej. Foto / captura o video de 5 s',
-    repeatableLabel: 'Hábito diario / repetible 🔄',
+    repeatableLabel: 'Hábito diario / repetible',
     repeatableDesc: 'La tarea se reinicia fácilmente tras aprobarla',
-    attachProofTitle: 'Adjuntar prueba 📷✨',
+    attachProofTitle: 'Adjuntar prueba',
     selectMediaLabel: 'Elegí una foto o video corto (máx. ~5 s)',
     tapChooseMedia: 'Tocá para elegir foto o video corto',
     mediaHint: 'Las imágenes se comprimen • Videos cortos (3–5 s)',
     optionalNoteLabel: 'Nota opcional para el Dueño',
-    sendReviewBtn: 'Enviar para revisión del Dueño ⏳',
-    reviewSubmissionTitle: 'Revisar entrega de tarea ♕',
-    noAttachmentNotice: '✨ Esta tarea no requiere adjunto',
+    sendReviewBtn: 'Enviar para revisión del Dueño',
+    reviewSubmissionTitle: 'Revisar entrega de tarea',
+    noAttachmentNotice: 'Esta tarea no requiere adjunto',
     tapZoomHint: 'Tocá la foto para verla en pantalla completa',
     acceptRewardLabel: 'Aceptar recompensa (+ puntos)',
     rejectPenaltyLabel: 'Penalización por rechazo (- puntos)',
     rejectBtn: '✕ Rechazar',
     acceptAwardBtn: '✓ Aceptar y premiar',
-    unlockOwnerTitle: 'Desbloquear Modo Dueño 🔐',
-    enterOwnerBtn: 'Entrar al Modo Dueño ♕',
-    notificationsTitle: 'Notificaciones 🔔',
+    unlockOwnerTitle: 'Desbloquear Modo Dueño',
+    enterOwnerBtn: 'Entrar al Modo Dueño',
+    notificationsTitle: 'Notificaciones',
     clearBtn: 'Borrar',
     resetModalDesc: 'Esto restablecerá el saldo a 0 y restaurará las tareas y recompensas iniciales.',
     cancelBtn: 'Cancelar',
     yesResetBtn: 'Sí, restablecer',
-    confirmBtn: 'Confirmar ✨',
+    confirmBtn: 'Confirmar',
     subTabRewards: 'Premios',
     subTabPunishments: 'Castigos',
     palettes: {
@@ -699,10 +710,49 @@ function renderAnimalWheelPopover() {
         class="w-full px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-between transition cursor-pointer ${
           active ? 'themed-accent-btn' : 'hover:bg-black/5'
         }">
-        <span>${item.emoji} ${item.brandName}</span>
+        <span class="flex items-center gap-2">${animalIconSvg(key, 'w-4 h-4')} ${item.brandName}</span>
         <span class="opacity-75">${item.kaomoji}</span>
       </button>`;
   }).join('');
+}
+
+function iconSvg(name, classNames = 'w-5 h-5') {
+  return `<svg aria-hidden="true" class="${classNames}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-${name}"></use></svg>`;
+}
+
+function notificationIconSvg(icon, classNames = 'w-4 h-4') {
+  const iconByEmoji = {
+    '🔔': 'bell',
+    '💬': 'chat',
+    '📋': 'copy',
+    '🎉': 'sparkle',
+    '🐾': 'paw',
+    '🎁': 'gift',
+    '🥕': 'points',
+    '🦴': 'points',
+    '🌿': 'points',
+    '🍯': 'points',
+    '🌲': 'points',
+    '💔': 'heart',
+    '📷': 'camera',
+    '⏳': 'clock',
+    '✅': 'check',
+    '🥀': 'heart',
+    '⏰': 'clock'
+  };
+  const iconName = iconByEmoji[icon] || (['bell', 'chat', 'copy', 'sparkle', 'paw', 'gift', 'points', 'heart', 'camera', 'clock', 'check'].includes(icon) ? icon : 'bell');
+  return iconSvg(iconName, classNames);
+}
+
+function animalIconSvg(animalKey, classNames = 'w-5 h-5') {
+  const iconByAnimal = {
+    bunny: 'bunny',
+    puppy: 'dog',
+    fawn: 'deer',
+    cub: 'bear',
+    wolf: 'wolf'
+  };
+  return iconSvg(iconByAnimal[normalizeAnimalKey(animalKey)], classNames);
 }
 
 function setAnimalWheelPopoverOpen(open) {
@@ -777,7 +827,7 @@ function spinAndRequestAnimalChange(nextAnimalKey, direction = 1) {
   const targetChild = stripEl.children[targetIdx];
   const targetOffsetY = targetChild ? targetChild.offsetTop : 0;
 
-  if (badgeEl) badgeEl.textContent = `${targetCfg.emoji} ⇅`;
+  if (badgeEl) badgeEl.innerHTML = `${animalIconSvg(normalized, 'w-4 h-4')} <span aria-hidden="true">⇅</span>`;
   if (kaomojiEl) kaomojiEl.textContent = targetCfg.kaomoji;
 
   const measureSpan = document.createElement('span');
@@ -897,7 +947,7 @@ function requestAnimalChange(nextAnimalKey) {
   const cfg = getAnimalConfig(normalized);
   const loc = getAnimalLocale(normalized);
 
-  document.getElementById('confirmAnimalEmoji').textContent = cfg.emoji;
+  document.getElementById('confirmAnimalEmoji').innerHTML = animalIconSvg(currentAnimal, 'w-10 h-10');
   document.getElementById('confirmAnimalTitle').textContent = t(
     `Switch to ${cfg.brandName}?`,
     `¿Cambiar a ${cfg.brandName}?`
@@ -949,7 +999,7 @@ async function confirmAnimalChange() {
   } else {
     renderAll();
   }
-  showToast(t(`Switched to ${cfg.brandName} ${cfg.emoji}`, `Cambiado a ${cfg.brandName} ${cfg.emoji}`));
+  showToast(t(`Switched to ${cfg.brandName}`, `Cambiado a ${cfg.brandName}`));
 }
 
 function applyAnimalBranding() {
@@ -964,7 +1014,7 @@ function applyAnimalBranding() {
   const kaomojiEl = document.getElementById('welcomeKaomojiSpan');
   const badgeEl = document.getElementById('welcomeAnimalBadge');
   if (kaomojiEl) kaomojiEl.textContent = cfg.kaomoji;
-  if (badgeEl) badgeEl.textContent = `${cfg.emoji} ⇅`;
+  if (badgeEl) badgeEl.innerHTML = `${animalIconSvg(currentAnimal, 'w-4 h-4')} <span aria-hidden="true">⇅</span>`;
 
   const welcomeEarsRow = document.getElementById('welcomeEarsRow');
   const heroEarsRow = document.getElementById('heroEarsRow');
@@ -977,33 +1027,33 @@ function applyAnimalBranding() {
   }
 
   const bgTreatEl = document.getElementById('bgFloatingTreatIcon');
-  if (bgTreatEl) bgTreatEl.textContent = cfg.treatEmoji;
+  if (bgTreatEl) bgTreatEl.innerHTML = iconSvg('points', 'w-8 h-8');
 
   const sideEmojiEl = document.getElementById('sideBrandEmoji');
   const sideTitleEl = document.getElementById('sideBrandTitle');
-  if (sideEmojiEl) sideEmojiEl.textContent = cfg.emoji;
+  if (sideEmojiEl) sideEmojiEl.innerHTML = animalIconSvg(currentAnimal, 'w-6 h-6');
   if (sideTitleEl) sideTitleEl.textContent = `${cfg.brandName} ${cfg.kaomoji}`;
 
   const tasksTitleEl = document.getElementById('tasksTabTitle');
   if (tasksTitleEl) tasksTitleEl.textContent = t(`${cfg.brandPrefix} Tasks ✿`, `Tareas para ${roleLabel} ✿`);
 
   const ledgerNavLabel = document.getElementById('sideNavLedgerLabel');
-  if (ledgerNavLabel) ledgerNavLabel.textContent = t(`${cfg.treatEmoji} Ledger`, `Historial ${cfg.treatEmoji}`);
+  if (ledgerNavLabel) ledgerNavLabel.textContent = t('Ledger', 'Historial');
 
   const ledgerTitleEl = document.getElementById('ledgerTabTitle');
-  if (ledgerTitleEl) ledgerTitleEl.textContent = t(`Points Ledger ${cfg.treatEmoji}`, `Historial de premios ${cfg.treatEmoji}`);
+  if (ledgerTitleEl) ledgerTitleEl.textContent = t('Points Ledger', 'Historial de puntos');
 
   const welcomeCreateTitle = document.getElementById('welcomeCreateTitle');
-  if (welcomeCreateTitle) welcomeCreateTitle.textContent = t(`Create a New Space ${cfg.treatEmoji}`, `Crear un espacio nuevo ${cfg.treatEmoji}`);
+  if (welcomeCreateTitle) welcomeCreateTitle.textContent = t('Create a New Space', 'Crear un espacio nuevo');
 
   const homeLogBtn = document.getElementById('homeLogCarrotsBtn');
-  if (homeLogBtn) homeLogBtn.innerHTML = `<span>${t('+ Log Points', '+ Registrar puntos')} ${cfg.treatEmoji}</span>`;
+  if (homeLogBtn) homeLogBtn.innerHTML = `${iconSvg('points', 'w-4 h-4')} <span>${t('+ Log Points', '+ Registrar puntos')}</span>`;
 
   const pointsModalTitle = document.getElementById('pointsModalTitle');
-  if (pointsModalTitle) pointsModalTitle.textContent = t(`Log ${cfg.brandName} ${cfg.treatEmoji}`, `Registrar ${cfg.brandName} ${cfg.treatEmoji}`);
+  if (pointsModalTitle) pointsModalTitle.textContent = t(`Log ${cfg.brandName}`, `Registrar ${cfg.brandName}`);
 
   const shopBalanceUnit = document.getElementById('shopBalanceUnit');
-  if (shopBalanceUnit) shopBalanceUnit.textContent = `${t('pts', 'puntos')} ${cfg.treatEmoji}`;
+  if (shopBalanceUnit) shopBalanceUnit.textContent = t('pts', 'puntos');
 
   const shopSubtitle = document.getElementById('shopTabSubtitle');
   if (shopSubtitle) shopSubtitle.textContent = t(`Spend ${cfg.brandName} on treats`, `Canjeá ${cfg.brandName} por premios`);
@@ -1012,7 +1062,7 @@ function applyAnimalBranding() {
   if (rewardCostLabel) rewardCostLabel.textContent = t(`Cost (${cfg.brandName})`, `Costo (${cfg.brandName})`);
 
   const addTaskModalTitle = document.getElementById('addTaskModalTitle');
-  if (addTaskModalTitle) addTaskModalTitle.textContent = t(`New ${cfg.brandPrefix} Task .☘︎ ݁˖`, `Nueva tarea para ${roleLabel} .☘︎ ݁˖`);
+  if (addTaskModalTitle) addTaskModalTitle.textContent = t(`New ${cfg.brandPrefix} Task`, `Nueva tarea para ${roleLabel}`);
 
   const pinModalDesc = document.getElementById('pinModalDesc');
   if (pinModalDesc) {
@@ -1058,7 +1108,7 @@ function applyAnimalBranding() {
   if (resetTitle) resetTitle.textContent = t(`Reset all ${cfg.brandName}?`, `¿Restablecer todos los ${cfg.brandName}?`);
 
   const resetEmoji = document.getElementById('resetModalEmoji');
-  if (resetEmoji) resetEmoji.textContent = `${cfg.emoji}💭`;
+  if (resetEmoji) resetEmoji.innerHTML = `${animalIconSvg(currentAnimal, 'w-10 h-10')} ${iconSvg('chat', 'w-7 h-7')}`;
 
   const pushHelp = document.getElementById('pushNotifHelpText');
   if (pushHelp) {
@@ -1083,9 +1133,9 @@ function updateNotifPermissionLabel() {
     return;
   }
   if (Notification.permission === 'granted') {
-    statusEl.textContent = t('System alerts enabled 🔔', 'Alertas del sistema activadas 🔔');
+    statusEl.textContent = t('System alerts enabled', 'Alertas del sistema activadas');
   } else if (Notification.permission === 'denied') {
-    statusEl.textContent = t('Blocked in browser settings ⚠️', 'Bloqueadas en el navegador ⚠️');
+    statusEl.textContent = t('Blocked in browser settings', 'Bloqueadas en el navegador');
   } else {
     statusEl.textContent = t('Tap Enable Alerts for push & sound', 'Tocá Activar avisos para push y sonido');
   }
@@ -1184,7 +1234,7 @@ function renderPushNotificationSettings() {
   const titleEl = document.getElementById('pushNotifCardTitle');
   if (!titleEl) return;
 
-  titleEl.textContent = t(`Push Notifications (${roleLabel}) 🔔`, `Notificaciones push (${roleLabel}) 🔔`);
+  titleEl.textContent = t(`Push Notifications (${roleLabel})`, `Notificaciones push (${roleLabel})`);
   document.getElementById('pushNotifCardSubtitle').textContent = prefs.enabled
     ? t('Push alerts enabled for this role on subscribed devices', 'Alertas push activadas para este rol en dispositivos suscritos')
     : t('Off — enable to receive push alerts on this role', 'Desactivado — activalo para recibir alertas push en este rol');
@@ -1213,7 +1263,7 @@ async function toggleRolePushNotifications() {
   }
 
   showToast(nextEnabled
-    ? t('Push alerts enabled for this role 🔔', 'Alertas push activadas para este rol 🔔')
+    ? t('Push alerts enabled for this role', 'Alertas push activadas para este rol')
     : t('Push alerts paused for this role', 'Alertas push pausadas para este rol'));
 }
 
@@ -1419,7 +1469,7 @@ async function requestSystemNotificationPermission() {
 
     await subscribeCurrentDeviceToPush();
     await triggerDeviceNotification(
-      t(`${cfg.brandName} Push Ready ${cfg.emoji}`, `Alertas push de ${cfg.brandName} listas ${cfg.emoji}`),
+      t(`${cfg.brandName} Push Ready`, `Alertas push de ${cfg.brandName} listas`),
       t(`This device is subscribed to ${cfg.brandName} push alerts.`, `Este dispositivo está suscrito a las alertas push de ${cfg.brandName}.`)
     );
     showToast(t('This device is subscribed to push alerts! 🔔✨', '¡Este dispositivo quedó suscrito a las alertas push! 🔔✨'));
@@ -1449,7 +1499,7 @@ function renderAlertsModalList() {
   if (list.length === 0) {
     container.innerHTML = `
       <div class="surface-soft rounded-2xl p-5 text-center space-y-1">
-        <div class="text-2xl">🔔</div>
+        <div class="flex justify-center">${notificationIconSvg('bell', 'w-7 h-7')}</div>
         <div class="text-xs font-bold">${t('No notifications yet', 'Todavía no hay notificaciones')}</div>
         <div class="text-[11px] opacity-70">${isOwnerMode
           ? t(`You'll be notified when ${escapeHtml(getDisplayUserName())} completes tasks or redeems rewards.`, `Te vamos a avisar cuando ${escapeHtml(getDisplayUserName())} complete tareas o canjee premios.`)
@@ -1462,7 +1512,7 @@ function renderAlertsModalList() {
   container.innerHTML = list.map(item => `
     <div class="surface-soft rounded-2xl p-3 flex items-start gap-2.5">
       <div class="w-8 h-8 rounded-full bg-white/80 text-[#2E3331] flex items-center justify-center text-base shrink-0">
-        ${escapeHtml(item.icon || '🔔')}
+        ${notificationIconSvg(item.icon || 'bell')}
       </div>
       <div class="min-w-0 flex-1">
         <div class="text-xs font-bold leading-snug">${escapeHtml(item.title)}</div>
@@ -1658,6 +1708,7 @@ function setLanguage(language) {
   applyAnimalBranding();
   applyEffectiveTheme();
   refreshWelcomeSyncStatusLabel();
+  renderDailyArticles();
   if (activeRoomCode) renderAll();
 }
 
@@ -1672,6 +1723,7 @@ function showMainApp() {
   document.getElementById('welcomeOverlay').classList.add('hidden');
   document.getElementById('mainAppContainer').classList.remove('hidden');
   document.getElementById('bottomNavBar').classList.remove('hidden');
+  renderDailyArticles();
 }
 
 async function handleWelcomeCreate() {
@@ -1811,6 +1863,7 @@ async function connectToRoom(roomCode, startAsOwner = false) {
         applyEffectiveTheme();
         renderAll();
         detectAndAlertNewIncomingNotifications();
+        if (currentActiveTab === 'chat') markChatRead();
       }
     });
   } else {
@@ -1951,7 +2004,7 @@ function applyEffectiveTheme() {
 function toggleTheme() {
   manualThemeOverride = getEffectiveMode() === 'light' ? 'dark' : 'light';
   applyEffectiveTheme();
-  showToast(manualThemeOverride === 'dark' ? t('🌙 Night mode', '🌙 Modo noche') : t('☀️ Day mode', '☀️ Modo día'));
+  showToast(manualThemeOverride === 'dark' ? t('Night mode', 'Modo noche') : t('Day mode', 'Modo día'));
 }
 
 function handleGreetingClick() {
@@ -1994,7 +2047,7 @@ function copyInviteLink() {
 
 function showToast(message) {
   const toast = document.getElementById('toast');
-  document.getElementById('toastText').textContent = message;
+  document.getElementById('toastText').textContent = message.replace(/\s*[\p{Extended_Pictographic}\uFE0F\u200D]+$/u, '');
   toast.classList.remove('opacity-0', '-translate-y-3');
   toast.classList.add('opacity-100', 'translate-y-0');
   clearTimeout(toastTimeout);
@@ -2005,6 +2058,7 @@ function showToast(message) {
 }
 
 let activeShopSubTab = 'rewards';
+let editingChatMessageId = null;
 
 function switchShopSubTab(tab = 'rewards') {
   if (tab === 'punishments' && !isOwnerMode) {
@@ -2054,7 +2108,8 @@ function syncShopSubTabsForRole() {
 
 function switchTab(tabName) {
   currentActiveTab = tabName;
-  const views = ['home', 'tasks', 'chat', 'ledger', 'shop', 'settings'];
+  renderDailyArticles();
+  const views = ['home', 'tasks', 'chat', 'articles', 'ledger', 'shop', 'settings'];
   views.forEach(v => {
     document.getElementById(`view-${v}`).classList.toggle('hidden', v !== tabName);
 
@@ -2083,6 +2138,150 @@ function switchTab(tabName) {
     setTimeout(scrollChatToBottom, 50);
   }
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+const DAILY_ARTICLES = {
+  dominants: [
+    {
+      title: 'How submissive are doms?',
+      slug: 'how-submissive-are-doms',
+      summary: 'A dominant role can coexist with a submissive streak.'
+    },
+    {
+      title: 'Are cruel doms less caring?',
+      slug: 'are-cruel-doms-less-caring',
+      summary: 'Doms who enjoy humiliation or pain praise their partners just as much.'
+    },
+    {
+      title: 'Who wants bruises after a BDSM scene?',
+      slug: 'who-wants-bruises-after-a-bdsm-scene',
+      summary: 'A look at who enjoys seeing marks after impact play.'
+    },
+    {
+      title: 'Do submissives give their doms tasks?',
+      slug: 'do-subs-give-their-doms-tasks',
+      summary: 'Most task-setting flows from doms, but some subs write most of the tasks.'
+    },
+    {
+      title: 'Dom vs Sub Hotwife Kink: How the Two Sides Differ',
+      slug: 'dominant-vs-submissive-hotwife-profile',
+      summary: 'How dominant- and submissive-identifying people approach this kink.'
+    },
+    {
+      title: 'Do dominant-identifying people prefer FFM or MMF threesomes?',
+      slug: 'dominant-identifying-people-prefer-ffm-or-mmf-threesomes',
+      summary: 'A comparison of preferences across role groups.'
+    }
+  ],
+  submissives: [
+    {
+      title: 'How restrained do subs want to be?',
+      slug: 'how-restrained-do-subs-want-to-be',
+      summary: 'What submissive-identifying people prefer from restraint.'
+    },
+    {
+      title: 'Do subs want to be praised or degraded?',
+      slug: 'do-subs-want-to-be-praised-or-degraded',
+      summary: 'Praise and degradation can be separate preferences.'
+    },
+    {
+      title: 'Do subs want to initiate?',
+      slug: 'do-subs-want-to-initiate',
+      summary: 'What submissive-identifying quiz takers say about making the first move.'
+    },
+    {
+      title: 'How do people react to pain in BDSM?',
+      slug: 'how-do-people-react-to-pain-in-bdsm',
+      summary: 'Many submissives especially often choose surrender.'
+    },
+    {
+      title: 'Are self-described submissives comfortable saying no?',
+      slug: 'are-submissives-comfortable-saying-no',
+      summary: 'Many subs feel comfortable saying no directly.'
+    },
+    {
+      title: 'Who wants the additional-partner seat in cuckolding?',
+      slug: 'who-wants-the-additional-partner-seat-in-cuckolding',
+      summary: 'The seat was least popular with submissive-identifying quiz takers.'
+    }
+  ]
+};
+
+let activeArticleAudience = 'dominants';
+
+function renderArticleLink(article) {
+  const link = document.createElement('a');
+  link.href = `https://www.bemorekinky.com/research/${article.slug}`;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.className = 'block rounded-2xl surface-soft p-4 md:p-5 hover:opacity-80 transition';
+
+  const title = document.createElement('span');
+  title.className = 'block text-base font-bold leading-snug';
+  title.textContent = article.title;
+  const summary = document.createElement('span');
+  summary.className = 'block text-sm opacity-75 leading-relaxed mt-2';
+  summary.textContent = article.summary;
+  link.append(title, summary);
+  return link;
+}
+
+function getDailyArticles(articles) {
+  const [year, month, day] = getLocalDateKey().split('-').map(Number);
+  const dayNumber = Date.UTC(year, month - 1, day) / 86400000;
+  const firstIndex = dayNumber % articles.length;
+  return [articles[firstIndex], articles[(firstIndex + 1) % articles.length]];
+}
+
+function renderArticleLinks(container, articles) {
+  container.replaceChildren(...articles.map(renderArticleLink));
+}
+
+function setArticleAudience(audience) {
+  activeArticleAudience = audience === 'submissives' ? 'submissives' : 'dominants';
+  const dominantButton = document.getElementById('articleAudienceDominants');
+  const submissiveButton = document.getElementById('articleAudienceSubmissives');
+  dominantButton.classList.toggle('themed-accent-btn', activeArticleAudience === 'dominants');
+  dominantButton.classList.toggle('themed-secondary-btn', activeArticleAudience !== 'dominants');
+  dominantButton.setAttribute('aria-pressed', String(activeArticleAudience === 'dominants'));
+  submissiveButton.classList.toggle('themed-accent-btn', activeArticleAudience === 'submissives');
+  submissiveButton.classList.toggle('themed-secondary-btn', activeArticleAudience !== 'submissives');
+  submissiveButton.setAttribute('aria-pressed', String(activeArticleAudience === 'submissives'));
+  renderDailyArticles();
+}
+
+function renderDailyArticles() {
+  const dominantArticles = getDailyArticles(DAILY_ARTICLES.dominants);
+  const submissiveArticles = getDailyArticles(DAILY_ARTICLES.submissives);
+  const dominantContainers = ['dailyArticleDominants', 'mobileDailyArticleDominants'];
+  const submissiveContainers = ['dailyArticleSubmissives', 'mobileDailyArticleSubmissives'];
+
+  dominantContainers.forEach(id => {
+    const container = document.getElementById(id);
+    if (container) renderArticleLinks(container, dominantArticles);
+  });
+  submissiveContainers.forEach(id => {
+    const container = document.getElementById(id);
+    if (container) renderArticleLinks(container, submissiveArticles);
+  });
+
+  const mobileContent = document.getElementById('mobileDailyArticleContent');
+  if (mobileContent) {
+    mobileContent.classList.toggle('hidden', activeArticleAudience !== 'dominants');
+  }
+  const mobileSubmissiveContent = document.getElementById('mobileDailyArticleSubmissiveContent');
+  if (mobileSubmissiveContent) {
+    mobileSubmissiveContent.classList.toggle('hidden', activeArticleAudience !== 'submissives');
+  }
+}
+
+function scheduleDailyArticleRefresh() {
+  const now = new Date();
+  const nextMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+  window.setTimeout(() => {
+    renderDailyArticles();
+    scheduleDailyArticleRefresh();
+  }, nextMidnight.getTime() - now.getTime());
 }
 
 let punishmentSendMode = 'single'; // 'single' | 'pick_two'
@@ -2119,7 +2318,7 @@ function togglePunishmentSelection(punishmentId) {
 
 async function submitNewPunishment() {
   if (!isOwnerMode) {
-    showToast(t('Unlock Owner Mode first ♕', 'Desbloqueá primero el Modo Dueño ♕'));
+    showToast(t('Unlock Owner Mode first', 'Desbloqueá primero el Modo Dueño'));
     return;
   }
   const emojiEl = document.getElementById('punishmentEmojiInput');
@@ -2269,14 +2468,14 @@ function renderPunishmentsPanel() {
   const pickTwoBtn = document.getElementById('punishmentModePickTwoBtn');
   const hintEl = document.getElementById('punishmentSelectionHint');
   const listEl = document.getElementById('punishmentsManageList');
-  const sendBtn = document.getElementById('sendPunishmentCardBtn');
 
   if (titleEl) titleEl.textContent = t('New Punishment', 'Nuevo castigo');
   if (badgeEl) badgeEl.textContent = `${list.length}`;
   if (titleInput) titleInput.placeholder = t('e.g. No sweet treats today', 'ej. Sin dulces hoy');
   if (addBtn) addBtn.textContent = t('+ Add', '+ Agregar');
   if (modeLabel) modeLabel.textContent = t('Send to Chat as Card', 'Enviar al chat como tarjeta');
-  if (sendBtn) sendBtn.textContent = t('Send Punishment Card 💬', 'Enviar tarjeta de castigo 💬');
+  const sendBtnText = document.getElementById('sendPunishmentCardBtnText');
+  if (sendBtnText) sendBtnText.textContent = t('Send Punishment Card', 'Enviar tarjeta de castigo');
 
   const isPickTwo = punishmentSendMode === 'pick_two';
   if (singleBtn) {
@@ -2579,7 +2778,7 @@ async function handleProofFileSelected(event) {
 
   if (file.type.startsWith('image/')) {
     try {
-      labelEl.textContent = t('Compressing photo... ✨', 'Comprimiendo foto... ✨');
+      labelEl.textContent = t('Compressing photo...', 'Comprimiendo foto...');
       const compressedDataUrl = await compressImageFile(file, 480, 0.7);
       pendingProofDataUrl = compressedDataUrl;
       pendingProofMediaType = 'image';
@@ -2588,7 +2787,7 @@ async function handleProofFileSelected(event) {
       imgEl.classList.remove('hidden');
       previewBox.classList.remove('hidden');
       labelEl.textContent = file.name;
-      metaEl.textContent = t('📷 Photo ready to send!', '📷 ¡Foto lista para enviar!');
+      metaEl.textContent = t('Photo ready to send!', '¡Foto lista para enviar!');
     } catch (err) {
       showToast(t('Could not read photo—try another image', 'No se pudo leer la foto—probá con otra imagen'));
       labelEl.textContent = tx('tapChooseMedia');
@@ -2599,12 +2798,12 @@ async function handleProofFileSelected(event) {
       pendingProofDataUrl = '';
       pendingProofMediaType = '';
       previewBox.classList.add('hidden');
-      labelEl.textContent = t('Video too large—record a shorter 3–5 sec clip! 🎥', 'Video muy pesado—grabá un clip corto de 3 a 5 s 🎥');
+      labelEl.textContent = t('Video too large—record a shorter 3–5 sec clip!', 'Video muy pesado—grabá un clip corto de 3 a 5 s');
       showToast(t('Video exceeds 700KB cloud limit—keep it to 3–5 seconds! 🎥', 'El video supera los 700 KB—grabá un clip de 3 a 5 segundos 🎥'));
       return;
     }
     try {
-      labelEl.textContent = t('Preparing video clip... 🎥', 'Preparando video... 🎥');
+      labelEl.textContent = t('Preparing video clip...', 'Preparando video...');
       const videoDataUrl = await readFileAsDataUrl(file);
       pendingProofDataUrl = videoDataUrl;
       pendingProofMediaType = 'video';
@@ -2613,7 +2812,7 @@ async function handleProofFileSelected(event) {
       vidEl.classList.remove('hidden');
       previewBox.classList.remove('hidden');
       labelEl.textContent = file.name;
-      metaEl.textContent = t(`🎥 Video ready (${Math.round(file.size / 1024)} KB)`, `🎥 Video listo (${Math.round(file.size / 1024)} KB)`);
+      metaEl.textContent = t(`Video ready (${Math.round(file.size / 1024)} KB)`, `Video listo (${Math.round(file.size / 1024)} KB)`);
     } catch (err) {
       showToast(t('Could not load video clip', 'No se pudo cargar el video'));
       labelEl.textContent = tx('tapChooseMedia');
@@ -2621,6 +2820,7 @@ async function handleProofFileSelected(event) {
   } else {
     showToast(t('Please select a photo or video file 📷', 'Seleccioná una foto o un video 📷'));
   }
+  event.target.value = '';
 }
 
 async function confirmSubmitProof() {
@@ -2640,8 +2840,8 @@ async function confirmSubmitProof() {
   task.submittedAt = formatNow();
 
   const mediaTag = pendingProofMediaType === 'video'
-    ? t('🎥 video', '🎥 video')
-    : (pendingProofMediaType === 'image' ? t('📷 photo', '📷 foto') : t('completion', 'entrega'));
+    ? t('video', 'video')
+    : (pendingProofMediaType === 'image' ? t('photo', 'foto') : t('completion', 'entrega'));
   const doneProofBody = t(
     `${getDisplayUserName()} finished "${task.title}" and attached ${mediaTag} proof for review (+${task.points} pts)${note ? ` • Note: "${note}"` : ''}`,
     `${getDisplayUserName()} terminó "${task.title}" y adjuntó ${mediaTag} para revisar (+${task.points} pts)${note ? ` • Nota: "${note}"` : ''}`
@@ -2796,8 +2996,8 @@ async function handleOwnerRejectTask() {
   closeModal('reviewTaskModal');
   await saveState();
   showToast(penalty > 0
-    ? t(`Rejected (-${penalty} pts). ${getDisplayUserName()} can redo it 🐾`, `Rechazada (-${penalty} pts). ${getDisplayUserName()} puede rehacerla 🐾`)
-    : t(`Rejected—${getDisplayUserName()} can redo the task 🔄`, `Rechazada—${getDisplayUserName()} puede rehacer la tarea 🔄`)
+    ? t(`Rejected (-${penalty} pts). ${getDisplayUserName()} can redo it`, `Rechazada (-${penalty} pts). ${getDisplayUserName()} puede rehacerla`)
+    : t(`Rejected—${getDisplayUserName()} can redo the task`, `Rechazada—${getDisplayUserName()} puede rehacer la tarea`)
   );
 }
 
@@ -2814,13 +3014,13 @@ function notifyPointsChange(delta, note) {
 
 async function quickAdjustPoints(delta) {
   if (!isOwnerMode) {
-    showToast(t('Unlock Owner Mode to adjust points ♕', 'Desbloqueá el Modo Dueño para ajustar puntos ♕'));
+    showToast(t('Unlock Owner Mode to adjust points', 'Desbloqueá el Modo Dueño para ajustar puntos'));
     return;
   }
   const cfg = getAnimalConfig(currentAnimal);
   const note = delta === 10
     ? t(`Good ${getAnimalRoleLabel(currentAnimal)} bonus! ${cfg.treatEmoji}`, `¡Premio por portarse bien! ${cfg.treatEmoji}`)
-    : t('Extra sweet bonus! ✨', '¡Bonus extra dulce! ✨');
+    : t('Extra sweet bonus!', '¡Bonus extra dulce!');
 
   state.points = Number(state.points || 0) + delta;
   state.activity.unshift({
@@ -2871,7 +3071,7 @@ async function submitPointsModal() {
   const note = document.getElementById('pointsReasonInput').value.trim() || (
     currentPointsMode === 'add'
       ? t(`Earned ${cfg.brandName} ${cfg.treatEmoji}`, `${cfg.brandName} ganados ${cfg.treatEmoji}`)
-      : t('Points deducted 🐾', 'Puntos descontados 🐾')
+      : t('Points deducted', 'Puntos descontados')
   );
 
   state.points = Number(state.points || 0) + delta;
@@ -2962,7 +3162,7 @@ async function submitNewReward() {
 
 async function deleteReward(rewardId) {
   if (!isOwnerMode) {
-    showToast(t('Only Owner can remove rewards ♕', 'Solo el Dueño puede quitar recompensas ♕'));
+    showToast(t('Only Owner can remove rewards', 'Solo el Dueño puede quitar recompensas'));
     return;
   }
   state.rewards = state.rewards.filter(r => r.id !== rewardId);
@@ -2982,7 +3182,7 @@ async function saveLocalTimeProfile() {
 
 async function saveSettingsFromTab() {
   if (!isOwnerMode) {
-    showToast(t('Unlock Owner Mode first ♕', 'Desbloqueá primero el Modo Dueño ♕'));
+    showToast(t('Unlock Owner Mode first', 'Desbloqueá primero el Modo Dueño'));
     return;
   }
   const nextPin = document.getElementById('settingsOwnerPinInput').value.trim();
@@ -3058,6 +3258,7 @@ async function handleProfileAvatarUpload(event) {
   } catch (e) {
     showToast(t('Could not upload photo—try another image', 'No se pudo subir la foto—probá con otra'));
   }
+  event.target.value = '';
 }
 
 async function removeCurrentProfileAvatar() {
@@ -3137,7 +3338,11 @@ async function markChatRead() {
   state[field] = latestId;
   saveLocalRoomBackup(activeRoomCode, state);
   if (isCloudReady && currentUser) {
-    try { await updateDoc(getRoomDocRef(activeRoomCode), { [field]: latestId }); } catch (e) {}
+    try {
+      await updateDoc(getRoomDocRef(activeRoomCode), { [field]: latestId });
+    } catch (error) {
+      console.error('Failed to sync chat read receipt:', error);
+    }
   }
 }
 
@@ -3151,17 +3356,53 @@ async function sendChatMessage() {
   const msgId = Date.now();
 
   if (!Array.isArray(state.messages)) state.messages = [];
+  editingChatMessageId = null;
   state.messages.push({ id: msgId, sender: senderRole, senderName, text, time: formatNow() });
   state.messages = state.messages.slice(-80);
   state[isOwnerMode ? 'ownerReadChatId' : 'bunnyReadChatId'] = msgId;
 
   const recipientRole = isOwnerMode ? 'bunny' : 'owner';
   pushSharedNotification(recipientRole, '💬', t(`New message from ${senderName}`, `Nuevo mensaje de ${senderName}`), text);
-  dispatchRolePushNotification(recipientRole, 'chat', `💬 ${senderName}`, text);
+  dispatchRolePushNotification(recipientRole, 'chat', senderName, text);
 
   input.value = '';
   await saveState();
   scrollChatToBottom();
+}
+
+function startEditChatMessage(messageId) {
+  const myRole = isOwnerMode ? 'owner' : 'bunny';
+  const message = (state.messages || []).find(item => String(item.id) === String(messageId));
+  if (!message || message.sender !== myRole || message.type) return;
+  editingChatMessageId = String(message.id);
+  renderPresenceAndChat();
+  const input = document.getElementById('chatEditMessageInput');
+  if (input) {
+    input.focus();
+    input.select();
+  }
+}
+
+function cancelChatMessageEdit() {
+  editingChatMessageId = null;
+  renderPresenceAndChat();
+}
+
+async function saveChatMessageEdit(messageId) {
+  const myRole = isOwnerMode ? 'owner' : 'bunny';
+  const message = (state.messages || []).find(item => String(item.id) === String(messageId));
+  const input = document.getElementById('chatEditMessageInput');
+  const text = input?.value.trim() || '';
+  if (!message || message.sender !== myRole || message.type) return;
+  if (!text) {
+    showToast(t('A message cannot be empty.', 'El mensaje no puede quedar vacío.'));
+    return;
+  }
+
+  message.text = text;
+  message.editedAt = formatNow();
+  editingChatMessageId = null;
+  await saveState();
 }
 
 async function clearChatHistory() {
@@ -3203,7 +3444,7 @@ function renderPresenceAndChat() {
     document.getElementById('settingsAvatarTitle').textContent = isOwnerMode
       ? t(`${getDisplayPartnerName()}'s Photo (Owner)`, `Foto de ${getDisplayPartnerName()} (Dueño)`)
       : t(`${getDisplayUserName()}'s Photo (${getAnimalRoleLabel(currentAnimal)})`, `Foto de ${getDisplayUserName()} (${getAnimalRoleLabel(currentAnimal)})`);
-    settingsFallback.textContent = isOwnerMode ? '♕' : cfg.emoji;
+    settingsFallback.innerHTML = isOwnerMode ? iconSvg('crown', 'w-6 h-6') : animalIconSvg(currentAnimal, 'w-6 h-6');
     if (myAvatar) {
       settingsImg.src = myAvatar;
       settingsImg.classList.remove('hidden');
@@ -3260,7 +3501,7 @@ function renderPresenceAndChat() {
       chatHeaderEmoji.classList.add('hidden');
     } else {
       chatHeaderImg.classList.add('hidden');
-      chatHeaderEmoji.textContent = isOwnerMode ? cfg.emoji : '♕';
+      chatHeaderEmoji.innerHTML = isOwnerMode ? iconSvg('crown') : animalIconSvg(currentAnimal);
       chatHeaderEmoji.classList.remove('hidden');
     }
   }
@@ -3283,7 +3524,7 @@ function renderPresenceAndChat() {
   if (msgs.length === 0) {
     container.innerHTML = `
       <div class="my-auto text-center py-8 px-4 space-y-1.5 opacity-75">
-        <div class="text-3xl">${cfg.emoji}💬</div>
+        <div class="flex justify-center gap-2">${animalIconSvg(currentAnimal, 'w-8 h-8')}${iconSvg('chat', 'w-8 h-8')}</div>
         <div class="text-sm font-bold">${t(`Say hi to ${escapeHtml(partnerDisplayName)}!`, `¡Saludá a ${escapeHtml(partnerDisplayName)}!`)}</div>
         <div class="text-xs">${t('Messages sync live between both devices.', 'Los mensajes se sincronizan en vivo entre ambos dispositivos.')}</div>
       </div>`;
@@ -3291,6 +3532,7 @@ function renderPresenceAndChat() {
   }
 
   const myRole = isOwnerMode ? 'owner' : 'bunny';
+  const partnerReadChatId = Number(state[isOwnerMode ? 'bunnyReadChatId' : 'ownerReadChatId'] || 0);
   container.innerHTML = msgs.map(m => {
     const isMine = m.sender === myRole;
 
@@ -3305,7 +3547,7 @@ function renderPresenceAndChat() {
               <span class="text-[11px] font-bold uppercase tracking-wide opacity-80">
                 ${isChoice ? t('Pick 1 of 2 Punishments', 'Elegí 1 de 2 castigos') : t('Assigned Punishment', 'Castigo asignado')}
               </span>
-              <span class="text-xs">🥀</span>
+              ${iconSvg('heart', 'w-4 h-4')}
             </div>
 
             ${!isChoice ? `
@@ -3338,7 +3580,7 @@ function renderPresenceAndChat() {
                         <span class="shrink-0">${escapeHtml(opt.emoji || '🥀')}</span>
                         <span class="truncate">${escapeHtml(opt.title || '')}</span>
                       </span>
-                      ${isPicked ? '<span class="text-xs shrink-0">✓</span>' : ''}
+                      ${isPicked ? iconSvg('check', 'w-3.5 h-3.5 shrink-0') : ''}
                     </button>`;
                 }).join('')}
               </div>
@@ -3355,12 +3597,35 @@ function renderPresenceAndChat() {
         </div>`;
     }
 
+    const isEditing = isMine && String(m.id) === editingChatMessageId;
+    const isSeen = isMine && Number(m.id) <= partnerReadChatId;
+    const messageId = Number(m.id);
     return `
       <div class="flex flex-col ${isMine ? 'items-end' : 'items-start'} max-w-[82%] ${isMine ? 'self-end' : 'self-start'}">
-        <div class="px-3.5 py-2.5 rounded-2xl text-xs md:text-sm font-semibold leading-snug break-words ${isMine ? 'themed-accent-btn rounded-br-xs' : 'surface-soft rounded-bl-xs'}">
-          ${escapeHtml(m.text)}
-        </div>
-        <span class="text-[10px] opacity-60 mt-0.5 px-1">${escapeHtml(m.time)}</span>
+        ${isEditing ? `
+          <form onsubmit="event.preventDefault(); saveChatMessageEdit(${messageId})" class="w-full space-y-2">
+            <input id="chatEditMessageInput" type="text" maxlength="400" value="${escapeHtml(m.text)}"
+              class="w-full px-3.5 py-2.5 rounded-2xl themed-input text-xs md:text-sm font-semibold focus:outline-none" />
+            <div class="flex justify-end gap-2">
+              <button type="button" onclick="cancelChatMessageEdit()" class="px-3 py-1.5 rounded-full surface-soft text-xs font-bold cursor-pointer">${t('Cancel', 'Cancelar')}</button>
+              <button type="submit" class="px-3 py-1.5 rounded-full themed-accent-btn text-xs font-bold cursor-pointer">${t('Save', 'Guardar')}</button>
+            </div>
+          </form>
+        ` : `
+          <div class="px-3.5 py-2.5 rounded-2xl text-xs md:text-sm font-semibold leading-snug break-words ${isMine ? 'themed-accent-btn rounded-br-xs' : 'surface-soft rounded-bl-xs'}">
+            ${escapeHtml(m.text)}
+          </div>
+          <div class="flex items-center gap-2 text-[10px] opacity-60 mt-0.5 px-1">
+            <span>${escapeHtml(m.time)}${m.editedAt ? ` · ${t('Edited', 'Editado')}` : ''}</span>
+            ${isMine ? `
+              <button type="button" onclick="startEditChatMessage(${messageId})" aria-label="${t('Edit message', 'Editar mensaje')}"
+                class="p-0.5 rounded hover:opacity-70 cursor-pointer">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/></svg>
+              </button>
+              ${isSeen ? `<span class="inline-flex items-center gap-1" title="${t('Seen', 'Visto')}"><svg class="w-4 h-3.5" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m1 8 4 4L14 3"/><path d="m7 8 4 4 8-9"/></svg><span>${t('Seen', 'Visto')}</span></span>` : ''}
+            ` : ''}
+          </div>
+        `}
       </div>`;
   }).join('');
 }
@@ -3376,10 +3641,10 @@ function renderTaskCard(task, compact = false) {
   const roleLabel = getAnimalRoleLabel(currentAnimal);
 
   const proofBadge = task.requireProof
-    ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full themed-secondary-btn">📷 ${escapeHtml(displayHint || t('Proof', 'Prueba'))}</span>`
+    ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full themed-secondary-btn">${iconSvg('camera', 'w-3 h-3 inline mr-1')} ${escapeHtml(displayHint || t('Proof', 'Prueba'))}</span>`
     : '';
   const timeBadge = task.scheduledTime
-    ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full surface-soft">⏰ ${escapeHtml(task.scheduledTime)}</span>`
+    ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full surface-soft">${iconSvg('clock', 'w-3 h-3 inline mr-1')} ${escapeHtml(task.scheduledTime)}</span>`
     : '';
   const penaltyBadge = (isOwnerMode && task.penalty > 0 && !isExample)
     ? `<span class="text-[10px] font-bold opacity-65">-${task.penalty} ${t('if rejected', 'si se rechaza')}</span>`
@@ -3401,27 +3666,27 @@ function renderTaskCard(task, compact = false) {
       actionControl = `
         <button type="button" onclick="handleBunnyTaskAction(${task.id})"
           class="px-3.5 py-1.5 rounded-full themed-accent-btn font-bold text-xs shadow-xs active:scale-95 transition shrink-0 cursor-pointer">
-          ${task.requireProof ? t('Done + Proof 📷', 'Listo + prueba 📷') : t('Mark Done ✓', 'Marcar hecha ✓')}
+          ${task.requireProof ? `${iconSvg('camera', 'w-3.5 h-3.5 inline mr-1')}${t('Done + Proof', 'Listo + prueba')}` : `${iconSvg('check', 'w-3.5 h-3.5 inline mr-1')}${t('Mark Done', 'Marcar hecha')}`}
         </button>`;
     }
   } else if (status === 'review') {
-    statusChip = `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full themed-secondary-btn">⏳ ${t('Under Revision', 'En revisión')}</span>`;
+    statusChip = `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full themed-secondary-btn">${iconSvg('clock', 'w-3 h-3 inline mr-1')}${t('Under Revision', 'En revisión')}</span>`;
     if (isOwnerMode) {
       actionControl = `
         <button type="button" onclick="openReviewTaskModal(${task.id})"
           class="px-3.5 py-1.5 rounded-full themed-accent-btn font-bold text-xs shadow-xs active:scale-95 transition shrink-0 cursor-pointer">
-          ${t('Review', 'Revisar')} ${task.proofMediaType === 'video' ? '🎥' : (task.proofMediaType === 'image' ? '📷' : '♕')}
+          ${t('Review', 'Revisar')} ${iconSvg(task.proofMediaType === 'video' ? 'video' : (task.proofMediaType === 'image' ? 'camera' : 'crown'), 'w-3.5 h-3.5 inline ml-1')}
         </button>`;
     } else {
       actionControl = `<span class="text-[11px] font-bold opacity-75 px-2.5 py-1 rounded-full surface-soft">${t('Sent to Owner', 'Enviada al Dueño')}</span>`;
     }
   } else if (status === 'approved') {
-    statusChip = `<span class="text-[11px] font-bold text-[#5EB589]">✓ ${t('Done today • Until tomorrow', 'Hecho hoy • Hasta mañana')}</span>`;
+    statusChip = `<span class="text-[11px] font-bold text-[#5EB589]">${iconSvg('check', 'w-3 h-3 inline mr-1')}${t('Done today • Until tomorrow', 'Hecho hoy • Hasta mañana')}</span>`;
     if (isOwnerMode && task.repeatable) {
       actionControl = `
         <button type="button" onclick="resetTaskToTodo(${task.id})"
           class="px-3 py-1.5 rounded-full surface-soft font-bold text-xs active:scale-95 transition shrink-0 cursor-pointer">
-          🔄 ${t('Reset', 'Reiniciar')}
+          ${iconSvg('refresh', 'w-3.5 h-3.5 inline mr-1')}${t('Reset', 'Reiniciar')}
         </button>`;
     } else {
       actionControl = `<span class="text-xs font-bold text-[#5EB589] px-2">★</span>`;
@@ -3432,7 +3697,7 @@ function renderTaskCard(task, compact = false) {
       actionControl = `
         <button type="button" onclick="handleBunnyTaskAction(${task.id})"
           class="px-3.5 py-1.5 rounded-full themed-accent-btn font-bold text-xs active:scale-95 transition shrink-0 cursor-pointer">
-          ${t('Redo Task', 'Rehacer tarea')} 🔄
+          ${iconSvg('refresh', 'w-3.5 h-3.5 inline mr-1')}${t('Redo Task', 'Rehacer tarea')}
         </button>`;
     } else {
       actionControl = `<span class="text-[11px] font-bold opacity-70">${t(`Returned to ${roleLabel}`, `Devuelta a ${roleLabel}`)}</span>`;
@@ -3490,11 +3755,11 @@ function renderAll() {
   if (isCloudReady) {
     syncDot.className = 'absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#5EB589] border-2 border-white';
     if (sideSyncDot) sideSyncDot.className = 'w-2 h-2 rounded-full bg-[#5EB589]';
-    syncBadge.textContent = t('☁️ Live Cloud Sync', '☁️ Sincronización en vivo');
+    syncBadge.innerHTML = `${iconSvg('cloud', 'w-3.5 h-3.5 mr-1')}<span>${t('Live Cloud Sync', 'Sincronización en vivo')}</span>`;
   } else {
     syncDot.className = 'absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#FFACC7] border-2 border-white';
     if (sideSyncDot) sideSyncDot.className = 'w-2 h-2 rounded-full bg-[#FFACC7]';
-    syncBadge.textContent = t('📱 Local Backup Mode', '📱 Copia local');
+    syncBadge.innerHTML = `${iconSvg('phone', 'w-3.5 h-3.5 mr-1')}<span>${t('Local Backup Mode', 'Copia local')}</span>`;
   }
 
   const roleTarget = getCurrentPushRole();
@@ -3507,7 +3772,7 @@ function renderAll() {
   if (unreadAlerts.length > 0) {
     alertDot.classList.remove('hidden');
     const latest = unreadAlerts[0];
-    document.getElementById('liveAlertBannerIcon').textContent = latest.icon || '🔔';
+    document.getElementById('liveAlertBannerIcon').innerHTML = notificationIconSvg(latest.icon || 'bell', 'w-5 h-5');
     document.getElementById('liveAlertBannerTitle').textContent = latest.title;
     document.getElementById('liveAlertBannerSub').textContent = latest.body;
     document.getElementById('liveAlertUnreadPill').textContent = unreadAlerts.length > 1
@@ -3519,15 +3784,16 @@ function renderAll() {
     liveBanner.classList.add('hidden');
   }
 
-  document.getElementById('headerRoleEmoji').textContent = isOwnerMode ? '♕' : cfg.emoji;
+  document.getElementById('headerRoleEmoji').innerHTML = isOwnerMode ? iconSvg('crown', 'w-4 h-4') : animalIconSvg(currentAnimal, 'w-4 h-4');
   document.getElementById('headerRoleText').textContent = isOwnerMode
     ? t('Owner Mode', 'Modo Dueño')
     : t(`${roleLabel} Mode`, `Modo ${roleLabel}`);
-  document.getElementById('headerLockIcon').textContent = isOwnerMode ? '🔓' : '🔒';
+  document.getElementById('headerLockIcon').innerHTML = iconSvg(isOwnerMode ? 'unlock' : 'lock', 'w-3.5 h-3.5');
 
-  document.getElementById('heroBalanceLabel').textContent = isOwnerMode
-    ? t(`${getDisplayUserName()}'s ${cfg.brandName} ${cfg.treatEmoji}`, `${cfg.brandName} de ${getDisplayUserName()} ${cfg.treatEmoji}`)
-    : t(`Your ${cfg.brandName} ${cfg.treatEmoji}`, `Tus ${cfg.brandName} ${cfg.treatEmoji}`);
+  const balanceLabel = isOwnerMode
+    ? t(`${getDisplayUserName()}'s ${cfg.brandName}`, `${cfg.brandName} de ${getDisplayUserName()}`)
+    : t(`Your ${cfg.brandName}`, `Tus ${cfg.brandName}`);
+  document.getElementById('heroBalanceLabel').innerHTML = `${iconSvg('points', 'w-4 h-4 shrink-0')}<span>${escapeHtml(balanceLabel)}</span>`;
   document.getElementById('pointsBalanceDisplay').textContent = state.points;
   document.getElementById('shopBalanceDisplay').textContent = state.points;
 
@@ -3549,9 +3815,10 @@ function renderAll() {
   document.getElementById('ownerRoomEditCard').classList.toggle('hidden', !isOwnerMode);
   document.getElementById('ownerResetCard').classList.toggle('hidden', !isOwnerMode);
 
-  document.getElementById('settingsRoleTitle').textContent = isOwnerMode
-    ? t(`Owner Mode Active (${getDisplayPartnerName()}) ♕`, `Modo Dueño activo (${getDisplayPartnerName()}) ♕`)
-    : t(`${roleLabel} Mode Active (${getDisplayUserName()}) ${cfg.emoji}`, `Modo ${roleLabel} activo (${getDisplayUserName()}) ${cfg.emoji}`);
+  const settingsRoleLabel = isOwnerMode
+    ? t(`Owner Mode Active (${getDisplayPartnerName()})`, `Modo Dueño activo (${getDisplayPartnerName()})`)
+    : t(`${roleLabel} Mode Active (${getDisplayUserName()})`, `Modo ${roleLabel} activo (${getDisplayUserName()})`);
+  document.getElementById('settingsRoleTitle').innerHTML = `${isOwnerMode ? iconSvg('crown', 'w-4 h-4 shrink-0') : animalIconSvg(currentAnimal, 'w-4 h-4 shrink-0')}<span>${escapeHtml(settingsRoleLabel)}</span>`;
   document.getElementById('settingsRoleSubtitle').textContent = isOwnerMode
     ? t(`Switch back to ${getDisplayUserName()}'s ${roleLabel} view`, `Volver a la vista ${roleLabel} de ${getDisplayUserName()}`)
     : t('Unlock Owner Mode with your 4-digit PIN', 'Desbloqueá el Modo Dueño con tu PIN de 4 dígitos');
@@ -3609,7 +3876,7 @@ function renderAll() {
   ];
   homeTasksEl.innerHTML = priorityTasks.length
     ? priorityTasks.slice(0, 3).map(t => renderTaskCard(t, true)).join('')
-    : `<div class="surface-card rounded-[22px] p-4 text-center text-xs opacity-70">${t('No tasks yet! Owner can add tasks above ✅', '¡Todavía no hay tareas! El Dueño puede agregar arriba ✅')}</div>`;
+    : `<div class="surface-card rounded-[22px] p-4 text-center text-xs opacity-70">${t('No tasks yet! Owner can add tasks above', '¡Todavía no hay tareas! El Dueño puede agregar arriba')}</div>`;
 
   const fullTasksEl = document.getElementById('fullTasksList');
   fullTasksEl.innerHTML = priorityTasks.length
@@ -3663,7 +3930,7 @@ function renderAll() {
           ${isOwnerMode ? `<button type="button" onclick="deleteReward(${r.id})" class="w-7 h-7 rounded-full surface-soft opacity-60 hover:opacity-100 text-xs font-bold flex items-center justify-center cursor-pointer">✕</button>` : ''}
         </div>
       </div>`;
-  }).join('') : `<div class="surface-card rounded-[24px] p-6 text-center text-sm opacity-70 md:col-span-2">${t('No rewards yet! Owner can add treats above 🍓', '¡Todavía no hay recompensas! El Dueño puede agregar premios arriba 🍓')}</div>`;
+  }).join('') : `<div class="surface-card rounded-[24px] p-6 text-center text-sm opacity-70 md:col-span-2">${t('No rewards yet! Owner can add treats above', '¡Todavía no hay recompensas! El Dueño puede agregar premios arriba')}</div>`;
 
   const homeActivity = document.getElementById('homeActivityList');
   const recentItems = state.activity.slice(0, 3);
@@ -3676,13 +3943,13 @@ function renderAll() {
       <span class="text-sm font-bold ${item.amount >= 0 ? 'text-[#5EB589]' : 'themed-highlight-text'} shrink-0">
         ${item.amount >= 0 ? '+' : ''}${item.amount}
       </span>
-    </div>`).join('') : `<div class="surface-card rounded-[20px] p-4 text-center text-xs opacity-70">${t(`No ${cfg.brandName} logged yet ✨`, `Todavía no hay ${cfg.brandName} registrados ✨`)}</div>`;
+    </div>`).join('') : `<div class="surface-card rounded-[20px] p-4 text-center text-xs opacity-70">${t(`No ${cfg.brandName} logged yet`, `Todavía no hay ${cfg.brandName} registrados`)}</div>`;
 
   const fullLedger = document.getElementById('fullLedgerList');
   fullLedger.innerHTML = state.activity.length ? state.activity.map(item => `
     <div class="surface-card rounded-[22px] p-3.5 flex items-center justify-between gap-2">
       <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 rounded-full surface-soft flex items-center justify-center text-sm shrink-0">${item.amount >= 0 ? cfg.treatEmoji : '🎀'}</div>
+        <div class="w-9 h-9 rounded-full surface-soft flex items-center justify-center shrink-0">${iconSvg(item.amount >= 0 ? 'points' : 'gift', 'w-4 h-4')}</div>
         <div class="min-w-0">
           <div class="font-bold text-sm truncate">${escapeHtml(item.note)}</div>
           <div class="text-[11px] opacity-65">${escapeHtml(item.time)}</div>
@@ -3724,6 +3991,50 @@ document.addEventListener('pointerdown', (e) => {
   if (!e.target.closest('#animalWheelContainer') && !e.target.closest('#animalWheelPopover')) {
     setAnimalWheelPopoverOpen(false);
   }
+});
+
+let lastMobileNavScrollY = window.scrollY;
+let mobileNavScrollScheduled = false;
+let mobileNavScrollDirection = 0;
+let mobileNavScrollDistance = 0;
+
+window.addEventListener('scroll', () => {
+  if (mobileNavScrollScheduled) return;
+  mobileNavScrollScheduled = true;
+
+  window.requestAnimationFrame(() => {
+    const nav = document.getElementById('topNavigationBar');
+    const currentScrollY = window.scrollY;
+    if (nav && window.matchMedia('(max-width: 767px)').matches) {
+      const scrollDelta = currentScrollY - lastMobileNavScrollY;
+      const direction = Math.sign(scrollDelta);
+      if (direction && direction !== mobileNavScrollDirection) {
+        mobileNavScrollDirection = direction;
+        mobileNavScrollDistance = 0;
+      }
+      mobileNavScrollDistance += Math.abs(scrollDelta);
+
+      if (currentScrollY < 40 || (direction < 0 && mobileNavScrollDistance > 12)) {
+        nav.classList.remove('is-hidden-up');
+      } else if (currentScrollY > 80 && direction > 0 && mobileNavScrollDistance > 12) {
+        nav.classList.add('is-hidden-up');
+      }
+    } else {
+      nav?.classList.remove('is-hidden-up');
+      mobileNavScrollDirection = 0;
+      mobileNavScrollDistance = 0;
+    }
+    lastMobileNavScrollY = currentScrollY;
+    mobileNavScrollScheduled = false;
+  });
+}, { passive: true });
+
+window.addEventListener('resize', () => {
+  const nav = document.getElementById('topNavigationBar');
+  if (!window.matchMedia('(max-width: 767px)').matches) nav?.classList.remove('is-hidden-up');
+  lastMobileNavScrollY = window.scrollY;
+  mobileNavScrollDirection = 0;
+  mobileNavScrollDistance = 0;
 });
 
 // Exponer handlers globales para atributos onclick del HTML
@@ -3775,6 +4086,9 @@ Object.assign(window, {
   clearChatHistory,
   submitOwnerPin,
   clearAlertsForCurrentRole,
+  startEditChatMessage,
+  cancelChatMessageEdit,
+  saveChatMessageEdit,
   closeModal,
   handleWelcomeJoin,
   handleWelcomeCreate,
@@ -3787,6 +4101,7 @@ Object.assign(window, {
   confirmAnimalChange,
   spinAndRequestAnimalChange,
   switchShopSubTab,
+  setArticleAudience,
   setPunishmentSendMode,
   togglePunishmentSelection,
   submitNewPunishment,
@@ -3795,4 +4110,5 @@ Object.assign(window, {
   choosePunishmentOption,
 });
 
+scheduleDailyArticleRefresh();
 initApp();

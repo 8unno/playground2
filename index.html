@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name='impact-site-verification' value='2c7eba72-4364-4719-bbf3-777aeca53616'>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>BunnyPoints Ი⑅𐑼 Cute Rewards Tracker</title>
@@ -527,6 +528,17 @@
       box-shadow: var(--shadow-soft);
     }
 
+    @media (max-width: 767px) {
+      #topNavigationBar {
+        transition: transform 220ms ease;
+      }
+
+      #topNavigationBar.is-hidden-up {
+        transform: translateY(calc(-100% - 1rem));
+        pointer-events: none;
+      }
+    }
+
     .side-nav-active {
       background-color: var(--accent-primary);
       color: var(--accent-primary-text);
@@ -612,7 +624,39 @@
   </style>
 </head>
 <body data-palette="bunny-cotton" data-mode="light" class="min-h-screen pb-28 md:pb-12 relative">
-
+  <svg aria-hidden="true" class="hidden">
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16M8 7h8M8 11h8"/></symbol>
+    <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M10 21h4"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="icon-crown" viewBox="0 0 24 24"><path d="m2 8 5 4 5-8 5 8 5-4-2 12H4z"/><path d="M5 17h14"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></symbol>
+    <symbol id="icon-unlock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 7.5-2"/></symbol>
+    <symbol id="icon-points" viewBox="0 0 24 24"><path d="m12 2 2.7 6.1 6.7.6-5 4.5 1.4 6.6-5.8-3.4-5.8 3.4 1.4-6.6-5-4.5 6.7-.6z"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-4-.9L3 21l1.5-4.3A8 8 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="icon-video" viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></symbol>
+    <symbol id="icon-coffee" viewBox="0 0 24 24"><path d="M4 8h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M7 3v2M11 3v2M15 3v2"/></symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.6-2L20 12M4 12l2.9 5a7 7 0 0 0 11.6-2"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="icon-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></symbol>
+    <symbol id="icon-door" viewBox="0 0 24 24"><path d="M4 21h16M6 21V4l12-2v19"/><path d="M14 12h.01"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11S3.2 14 3.2 8.8A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6z"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z"/></symbol>
+    <symbol id="icon-gift" viewBox="0 0 24 24"><path d="M3 9h18v12H3zM2 5h20v4H2zM12 5v16"/><path d="M12 5H8a3 3 0 1 1 3-3c0 2 1 3 1 3zm0 0h4a3 3 0 1 0-3-3c0 2-1 3-1 3z"/></symbol>
+    <symbol id="icon-warning" viewBox="0 0 24 24"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3h.01"/></symbol>
+    <symbol id="icon-broom" viewBox="0 0 24 24"><path d="m14 4 6 6M4 20l5-1 9-9-4-4-9 9zM3 21l3-1"/></symbol>
+    <symbol id="icon-bunny" viewBox="0 0 24 24"><ellipse cx="8" cy="5" rx="2.2" ry="4"/><ellipse cx="16" cy="5" rx="2.2" ry="4"/><circle cx="12" cy="14" r="7"/><circle cx="9.5" cy="13" r=".7" fill="currentColor"/><circle cx="14.5" cy="13" r=".7" fill="currentColor"/><path d="m11 16 1 1 1-1"/></symbol>
+    <symbol id="icon-paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4"/><ellipse cx="5.5" cy="10" rx="2" ry="2.5"/><ellipse cx="10" cy="6.5" rx="2" ry="2.5"/><ellipse cx="14" cy="6.5" rx="2" ry="2.5"/><ellipse cx="18.5" cy="10" rx="2" ry="2.5"/></symbol>
+    <symbol id="icon-dog" viewBox="0 0 24 24"><path d="M6 8 3 5v8a9 9 0 0 0 18 0V5l-3 3"/><circle cx="9" cy="12" r=".8" fill="currentColor"/><circle cx="15" cy="12" r=".8" fill="currentColor"/><path d="M10 16a3 3 0 0 0 4 0"/></symbol>
+    <symbol id="icon-deer" viewBox="0 0 24 24"><path d="M7 9 4 4 2 3m2 1 3 1M17 9l3-5 2-1m-2 1-3 1"/><path d="M7 9a5 5 0 0 1 10 0v4a5 5 0 0 1-10 0z"/><circle cx="10" cy="11" r=".7" fill="currentColor"/><circle cx="14" cy="11" r=".7" fill="currentColor"/><path d="m11 15 1 1 1-1"/></symbol>
+    <symbol id="icon-bear" viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="13" r="8"/><circle cx="9.5" cy="12" r=".7" fill="currentColor"/><circle cx="14.5" cy="12" r=".7" fill="currentColor"/><path d="M10 16a3 3 0 0 0 4 0"/></symbol>
+    <symbol id="icon-wolf" viewBox="0 0 24 24"><path d="M4 4 10 7h4l6-3-2 9a6 6 0 0 1-12 0z"/><path d="m9 17 3 4 3-4"/><circle cx="9" cy="11" r=".7" fill="currentColor"/><circle cx="15" cy="11" r=".7" fill="currentColor"/></symbol>
+  </svg>
   <!-- Capa global de círculos asimétricos y adornos flotantes dentro de la habitación -->
   <div id="roomAsymmetricCircles" class="fixed inset-0 pointer-events-none overflow-hidden z-0">
     <div class="asym-circle w-64 h-60 md:w-96 md:h-88 -top-16 -left-16" style="background: var(--circle-1);"></div>
@@ -623,7 +667,7 @@
       <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/>
     </svg>
     <div id="bgFloatingTreatIcon" class="absolute top-1/3 left-3 md:left-10 w-8 h-8 md:w-10 md:h-10 flex items-center justify-center text-2xl md:text-3xl animate-float-delayed opacity-75 select-none">
-      🥕
+      <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#icon-points"></use></svg>
     </div>
     <svg class="absolute bottom-28 right-5 md:right-14 w-10 h-10 md:w-14 md:h-14 themed-highlight-text opacity-25 rotate-12" viewBox="0 0 24 24" fill="currentColor">
       <ellipse cx="12" cy="15.5" rx="4.5" ry="3.5"/>
@@ -681,7 +725,9 @@
                 </span><span class="animal-static-word">Points</span>
               </span>
               <span id="welcomeKaomojiSpan" class="animal-static-word">Ი⑅𐑼</span>
-              <span id="welcomeAnimalBadge" class="text-xs font-bold px-2 py-0.5 rounded-full themed-secondary-btn inline-flex items-center">🐰 ⇅</span>
+              <span id="welcomeAnimalBadge" class="text-xs font-bold px-2 py-0.5 rounded-full themed-secondary-btn inline-flex items-center gap-1">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg><span aria-hidden="true">⇅</span>
+              </span>
             </h1>
           </div>
           <div id="animalWheelPopover" class="hidden absolute top-full left-1/2 -translate-x-1/2 mt-1.5 surface-card rounded-2xl p-2 space-y-1 min-w-[215px] text-left shadow-xl z-30"></div>
@@ -717,7 +763,7 @@
 
         <div class="surface-card rounded-[28px] p-5 md:p-6 space-y-3.5">
           <div class="flex items-center justify-between">
-            <h2 id="welcomeCreateTitle" class="font-bold text-base md:text-lg">Create a New Space 🥕</h2>
+            <h2 id="welcomeCreateTitle" class="font-bold text-base md:text-lg">Create a New Space</h2>
             <span data-i18n="newBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full themed-accent-btn">New</span>
           </div>
 
@@ -750,28 +796,35 @@
   </div>
   
     <!-- Contenedor principal de la app -->
-  <div id="mainAppContainer" class="max-w-md md:max-w-4xl lg:max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 relative z-10 hidden">
-    <div class="md:flex md:items-start md:gap-6 lg:gap-8">
+  <div id="mainAppContainer" class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 relative z-10 hidden">
+    <div class="flex flex-col gap-4 lg:gap-6">
 
-      <!-- Barra lateral escritorio -->
-      <aside class="hidden md:flex md:flex-col md:w-56 lg:w-64 shrink-0 sticky top-8 side-rail rounded-[28px] p-4 space-y-5">
-        <div class="flex items-center gap-3 px-2 pt-1">
-          <div id="sideBrandEmoji" class="w-10 h-10 rounded-2xl themed-accent-btn flex items-center justify-center text-xl shadow-xs shrink-0">🐰</div>
-          <div class="min-w-0">
+      <!-- Navegación horizontal para tablet y escritorio -->
+      <aside id="topNavigationBar" class="flex items-center gap-1 md:gap-2 sticky top-2 z-20 side-rail rounded-[24px] p-2 !pr-4 md:p-3 md:!pr-7">
+        <div class="-ml-1 flex items-center gap-2 px-1 pt-1 md:gap-3 md:px-2">
+          <div id="sideBrandEmoji" class="w-10 h-10 rounded-2xl themed-accent-btn flex items-center justify-center shadow-xs shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
+          </div>
+          <button type="button" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle Day/Night Mode"
+            class="w-10 h-10 rounded-full surface-card flex items-center justify-center active:scale-90 transition-transform shrink-0 cursor-pointer">
+            <svg id="moonIcon" class="w-5 h-5 themed-highlight-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg id="sunIcon" class="w-5 h-5 text-[#FFCCA8] hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <div class="min-w-0 hidden lg:block">
             <div id="sideBrandTitle" class="font-bold text-base leading-tight truncate">BunnyPoints Ი⑅𐑼</div>
             <div data-i18n="rewardsAndTasks" class="text-[11px] opacity-70 truncate">Rewards & Tasks</div>
           </div>
         </div>
 
-        <nav class="space-y-1.5">
+        <nav class="hidden md:flex flex-1 items-center gap-1 overflow-x-auto">
           <button type="button" onclick="switchTab('home')" id="side-nav-home"
-            class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl side-nav-active text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl side-nav-active text-sm transition cursor-pointer">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9.5"/></svg>
             <span data-i18n="navHome">Home</span>
           </button>
 
           <button type="button" onclick="switchTab('tasks')" id="side-nav-tasks"
-            class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
             <div class="flex items-center gap-3">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
               <span data-i18n="navTasks">Tasks</span>
@@ -780,7 +833,7 @@
           </button>
 
           <button type="button" onclick="switchTab('chat')" id="side-nav-chat"
-            class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
             <div class="flex items-center gap-3">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               <span data-i18n="navChat">Chat</span>
@@ -789,77 +842,94 @@
           </button>
 
           <button type="button" onclick="switchTab('ledger')" id="side-nav-ledger"
-            class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
-            <span id="sideNavLedgerLabel">🥕 Ledger</span>
+            <span id="sideNavLedgerLabel">Ledger</span>
           </button>
 
           <button type="button" onclick="switchTab('shop')" id="side-nav-shop"
-            class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
             <span data-i18n="navShop">Shop</span>
           </button>
 
           <button type="button" onclick="switchTab('settings')" id="side-nav-settings"
-            class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
             <span data-i18n="navSettings">Settings</span>
           </button>
+          <button type="button" onclick="switchTab('articles')" id="side-nav-articles"
+            class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-book"></use></svg>
+            <span data-i18n="navArticles">Articles</span>
+          </button>
         </nav>
 
-        <div class="pt-3 border-t space-y-2" style="border-color: var(--border-soft);">
-          <div class="flex items-center justify-between px-1 text-[11px] font-bold opacity-75">
-            <span data-i18n="activeSpace">Active Space</span>
-            <span id="sideSyncDot" class="w-2 h-2 rounded-full bg-[#5EB589]"></span>
-          </div>
+        <div class="ml-auto flex items-center gap-1 md:gap-2 pl-1 md:pl-3 border-l shrink-0" style="border-color: var(--border-soft);">
+          <button type="button" id="headerRoleBtn" onclick="handleRoleToggle()"
+            class="min-w-0 px-1.5 md:px-4 py-2 rounded-full surface-card text-[11px] lg:text-sm font-bold flex items-center gap-1 md:gap-1.5 active:scale-95 transition-transform cursor-pointer">
+            <span id="headerRoleEmoji" class="w-4 h-4 shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
+            </span>
+            <span id="headerRoleText" class="min-w-0 truncate">Bunny Mode</span>
+            <span id="headerLockIcon" class="opacity-70 shrink-0">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-lock"></use></svg>
+            </span>
+          </button>
+
+          <button type="button" id="headerAlertsBtn" onclick="openAlertsModal()" aria-label="Notifications"
+            class="w-9 h-9 md:w-11 md:h-11 rounded-full surface-card flex items-center justify-center active:scale-90 transition-transform relative shrink-0 cursor-pointer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-bell"></use></svg>
+            <span id="headerAlertDot" class="hidden absolute top-2 right-2.5 w-2.5 h-2.5 rounded-full bg-[#FF6B9D] border-2 border-white"></span>
+          </button>
+
+          <button type="button" onclick="handleProfileBadgeClick()" aria-label="Profile & Space"
+            class="w-9 h-9 md:w-11 md:h-11 rounded-full themed-accent-btn border-2 border-white shadow-sm flex items-center justify-center active:scale-90 transition-transform relative shrink-0 cursor-pointer">
+            <span class="w-full h-full rounded-full overflow-hidden flex items-center justify-center">
+              <img id="headerProfileImg" src="" alt="Profile" class="hidden w-full h-full object-cover" />
+              <svg id="headerDefaultPawIcon" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <ellipse cx="12" cy="15.5" rx="4.3" ry="3.3"/><circle cx="6.8" cy="10.8" r="1.7"/><circle cx="10.1" cy="8.4" r="1.8"/><circle cx="13.9" cy="8.4" r="1.8"/><circle cx="17.2" cy="10.8" r="1.7"/>
+              </svg>
+            </span>
+            <span id="syncIndicatorDot" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#5EB589] border-2 border-white"></span>
+          </button>
+        </div>
+
+        <div class="hidden 2xl:flex items-center gap-2 pl-3 border-l" style="border-color: var(--border-soft);">
+          <span id="sideSyncDot" class="w-2 h-2 rounded-full bg-[#5EB589]"></span>
           <button type="button" onclick="copyRoomCode()"
-            class="w-full py-2 px-3 rounded-2xl surface-soft text-xs font-bold flex items-center justify-between active:scale-95 transition cursor-pointer">
+            class="py-2 px-3 rounded-2xl surface-soft text-xs font-bold flex items-center gap-2 active:scale-95 transition cursor-pointer">
             <span id="sideRoomCodeText" class="truncate">BUNNY-0000</span>
-            <span data-i18n="copyBtn">Copy 📋</span>
+            <span class="inline-flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-copy"></use></svg>
+              <span data-i18n="copyBtn">Copy</span>
+            </span>
           </button>
         </div>
       </aside>
 
+      <div class="grid xl:grid-cols-[minmax(180px,1fr)_minmax(0,4fr)_minmax(180px,1fr)] items-start gap-4 xl:gap-6">
+        <aside class="hidden xl:block sticky top-24">
+          <section class="surface-card rounded-[24px] p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
+              <h2 data-i18n="articlesForDominants" class="font-bold text-sm">For dominants</h2>
+            </div>
+            <div id="dailyArticleDominants" class="space-y-3"></div>
+          </section>
+        </aside>
+
       <!-- Columna de contenido principal -->
-      <div class="flex-1 min-w-0">
+      <div class="min-w-0">
 
         <header class="flex items-center justify-between gap-2 mb-4 md:mb-6">
-          <div class="flex items-center gap-2.5 min-w-0">
-            <button type="button" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle Day/Night Mode"
-              class="w-11 h-11 rounded-full surface-card flex items-center justify-center active:scale-90 transition-transform shrink-0 cursor-pointer">
-              <svg id="moonIcon" class="w-5 h-5 themed-highlight-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-              <svg id="sunIcon" class="w-5 h-5 text-[#FFCCA8] hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-            </button>
-
+          <div class="min-w-0">
             <h1 onclick="handleGreetingClick()" class="hidden md:flex text-2xl lg:text-3xl font-bold tracking-tight cursor-pointer items-center gap-2 group truncate">
               <span id="desktopGreetingContainer">Hi, BunBun</span>
               <svg class="w-5 h-5 text-[#FFB870] group-hover:rotate-12 transition-transform shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L14.2 9.2L22 12L14.2 14.8L12 23L9.8 14.8L2 12L9.8 9.2L12 1Z"/></svg>
             </h1>
           </div>
 
-          <div class="flex items-center gap-2 shrink-0">
-            <button type="button" id="headerRoleBtn" onclick="handleRoleToggle()"
-              class="px-3.5 md:px-4 py-2 rounded-full surface-card text-xs md:text-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform cursor-pointer">
-              <span id="headerRoleEmoji">🐰</span>
-              <span id="headerRoleText">Bunny Mode</span>
-              <span id="headerLockIcon" class="opacity-70 text-[11px]">🔒</span>
-            </button>
-
-            <button type="button" id="headerAlertsBtn" onclick="openAlertsModal()" aria-label="Notifications"
-              class="w-11 h-11 rounded-full surface-card flex items-center justify-center active:scale-90 transition-transform relative shrink-0 cursor-pointer">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-              <span id="headerAlertDot" class="hidden absolute top-2 right-2.5 w-2.5 h-2.5 rounded-full bg-[#FF6B9D] border-2 border-white"></span>
-            </button>
-
-            <button type="button" onclick="handleProfileBadgeClick()" aria-label="Profile & Space"
-              class="w-11 h-11 rounded-full themed-accent-btn border-2 border-white shadow-sm flex items-center justify-center active:scale-90 transition-transform relative shrink-0 overflow-hidden cursor-pointer">
-              <img id="headerProfileImg" src="" alt="Profile" class="hidden w-full h-full object-cover" />
-              <svg id="headerDefaultPawIcon" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-                <ellipse cx="12" cy="15.5" rx="4.3" ry="3.3"/><circle cx="6.8" cy="10.8" r="1.7"/><circle cx="10.1" cy="8.4" r="1.8"/><circle cx="13.9" cy="8.4" r="1.8"/><circle cx="17.2" cy="10.8" r="1.7"/>
-              </svg>
-              <span id="syncIndicatorDot" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#5EB589] border-2 border-white"></span>
-            </button>
-          </div>
         </header>
 
         <div class="md:hidden flex items-center justify-between gap-2 mb-3">
@@ -870,7 +940,7 @@
 
           <button type="button" onclick="copyRoomCode()" title="Copy Room Code"
             class="px-3 py-1 rounded-full surface-soft text-[11px] font-bold flex items-center gap-1 shrink-0 active:scale-95 transition cursor-pointer">
-            <span>🏠</span>
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-home"></use></svg>
             <span id="headerRoomCodeText">BUNNY-0000</span>
           </button>
         </div>
@@ -878,7 +948,9 @@
         <div id="liveAlertBanner" onclick="openAlertsModal()"
           class="hidden mb-4 surface-card rounded-2xl p-3.5 flex items-center justify-between gap-2.5 cursor-pointer active:scale-98 transition">
           <div class="flex items-center gap-2.5 min-w-0">
-            <span id="liveAlertBannerIcon" class="text-lg shrink-0">🔔</span>
+            <span id="liveAlertBannerIcon" class="text-lg shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-bell"></use></svg>
+            </span>
             <div class="min-w-0">
               <div id="liveAlertBannerTitle" class="text-xs font-bold truncate">New update</div>
               <div id="liveAlertBannerSub" class="text-[11px] opacity-75 truncate">Tap to view notifications</div>
@@ -900,10 +972,10 @@
                   </svg>
 
                   <div class="flex items-center justify-between gap-2">
-                    <span id="heroBalanceLabel" class="text-sm md:text-base font-bold tracking-wide opacity-95 flex items-center gap-1.5">Your BunnyPoints 🥕</span>
+                    <span id="heroBalanceLabel" class="text-sm md:text-base font-bold tracking-wide opacity-95 flex items-center gap-1.5">Your BunnyPoints</span>
                     <button type="button" id="homeLogCarrotsBtn" onclick="openPointsModal()"
                       class="hidden bg-white/85 hover:bg-white text-[#394A44] text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm flex items-center gap-1 active:scale-95 transition-transform cursor-pointer">
-                      <span>+ Log Points 🥕</span>
+                      <span>+ Log Points</span>
                     </button>
                   </div>
 
@@ -942,6 +1014,24 @@
             </div>
 
             <div class="lg:col-span-5 space-y-6">
+              <div class="flex items-center justify-between gap-3 lg:flex-col lg:items-end lg:gap-1.5">
+                <p data-i18n="donationMessage" class="text-[11px] lg:text-xs font-semibold opacity-75 text-left lg:text-right">
+                  Enjoying the space? Consider helping me out (｡•̀ᴗ-)✧
+                </p>
+                <div class="flex items-center gap-2 shrink-0">
+                  <a href="https://ko-fi.com/bunnypoints" target="_blank" rel="noopener noreferrer" aria-label="Support us on Ko-fi"
+                    class="px-3 py-2 rounded-full surface-card text-xs font-bold flex items-center gap-1.5 active:scale-95 transition-transform cursor-pointer">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-heart"></use></svg>
+                    <span>Ko-fi</span>
+                  </a>
+                  <a href="https://cafecito.app/bunnypoints" target="_blank" rel="noopener noreferrer" aria-label="Donar en Cafecito"
+                    class="px-3 py-2 rounded-full surface-card text-xs font-bold flex items-center gap-1.5 active:scale-95 transition-transform cursor-pointer">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-coffee"></use></svg>
+                    <span>Cafecito</span>
+                  </a>
+                </div>
+              </div>
+
               <section>
                 <div class="flex items-center justify-between mb-3">
                   <h2 data-i18n="navShop" class="text-lg font-bold flex items-center gap-1.5">Shop</h2>
@@ -1002,7 +1092,7 @@
 
           <div id="tasksReviewSummaryBanner" class="hidden surface-soft rounded-2xl px-4 py-3 flex items-center justify-between">
             <span class="text-xs font-bold flex items-center gap-1.5">
-              <span>⏳</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-clock"></use></svg>
               <span id="tasksReviewSummaryText">1 task waiting for Owner review</span>
             </span>
             <span data-i18n="underRevision" class="text-[11px] font-bold themed-highlight-text">Under Revision</span>
@@ -1018,7 +1108,9 @@
               <div class="flex items-center gap-3 min-w-0">
                 <div class="relative w-10 h-10 rounded-full themed-secondary-btn flex items-center justify-center shrink-0">
                   <img id="chatHeaderAvatarImg" src="" alt="Partner" class="hidden w-full h-full object-cover rounded-full" />
-                  <span id="chatHeaderAvatarEmoji" class="text-base">♕</span>
+                  <span id="chatHeaderAvatarEmoji" class="text-base">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
+                  </span>
                   <span id="chatHeaderOnlineDot" class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-[#B59CA5] border-2 border-white"></span>
                 </div>
                 <div class="truncate">
@@ -1035,8 +1127,10 @@
             <form onsubmit="event.preventDefault(); sendChatMessage();" class="p-3 border-t flex items-center gap-2" style="border-color: var(--border-soft);">
               <input id="chatMessageInput" type="text" maxlength="400" data-i18n-placeholder="chatPlaceholder" placeholder="Write a cute message..."
                 class="flex-1 px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
-              <button type="submit" data-i18n="sendBtn"
-                class="px-4 py-2.5 rounded-2xl themed-accent-btn font-bold text-xs shrink-0 active:scale-95 transition cursor-pointer">Send ❤︎</button>
+              <button type="submit"
+                class="px-4 py-2.5 rounded-2xl themed-accent-btn font-bold text-xs shrink-0 active:scale-95 transition cursor-pointer">
+                <svg class="inline w-3.5 h-3.5 mr-1 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-heart"></use></svg><span data-i18n="sendBtn">Send</span>
+              </button>
             </form>
           </div>
         </main>
@@ -1045,7 +1139,7 @@
         <main id="view-ledger" class="hidden space-y-4 animate-pop">
           <div class="flex items-center justify-between">
             <div>
-              <h2 id="ledgerTabTitle" class="text-xl md:text-2xl font-bold">Points Ledger 🥕</h2>
+              <h2 id="ledgerTabTitle" class="text-xl md:text-2xl font-bold">Points Ledger</h2>
               <p data-i18n="ledgerSubtitle" class="text-xs opacity-75">Every step, treat &amp; reward logged</p>
             </div>
             <button type="button" id="ledgerLogEntryBtn" onclick="openPointsModal()" data-i18n="logEntryBtn"
@@ -1167,14 +1261,15 @@
       onclick="sendPunishmentToChat()"
       class="w-full py-2.5 rounded-2xl themed-accent-btn font-bold text-xs md:text-sm shadow-sm active:scale-95 transition cursor-pointer"
     >
-      Send Punishment Card 💬
+      <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-chat"></use></svg>
+      <span id="sendPunishmentCardBtnText">Send Punishment Card</span>
     </button>
   </div>
 </div>
 
           <div class="surface-soft rounded-2xl px-4 py-3 flex items-center justify-between">
             <span data-i18n="availableBalance" class="text-xs font-bold opacity-80">Available Balance</span>
-            <span class="font-bold text-base themed-highlight-text"><span id="shopBalanceDisplay">0</span> <span id="shopBalanceUnit">pts 🥕</span></span>
+            <span class="font-bold text-base themed-highlight-text"><span id="shopBalanceDisplay">0</span> <span id="shopBalanceUnit">pts</span></span>
           </div>
 
           <div id="fullShopList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
@@ -1191,7 +1286,10 @@
             <div class="space-y-5">
               <div class="surface-card rounded-[24px] p-5 flex items-center justify-between gap-3">
                 <div>
-                  <div data-i18n="pushSoundAlerts" class="font-bold text-sm">Push &amp; Sound Alerts 🔔</div>
+                  <div class="font-bold text-sm flex items-center gap-1.5">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bell"></use></svg>
+                    <span data-i18n="pushSoundAlerts">Push &amp; Sound Alerts</span>
+                  </div>
                   <div id="notifPermissionStatusText" class="text-xs opacity-70">Alerts ready in-app</div>
                 </div>
                 <button type="button" onclick="requestSystemNotificationPermission()" data-i18n="enableAlertsBtn"
@@ -1201,7 +1299,7 @@
               <div class="surface-card rounded-[24px] p-5 space-y-3.5">
                 <div class="flex items-center justify-between gap-3">
                   <div>
-                    <div id="pushNotifCardTitle" class="font-bold text-sm">Push Notifications 🔔</div>
+                    <div id="pushNotifCardTitle" class="font-bold text-sm">Push Notifications</div>
                     <div id="pushNotifCardSubtitle" class="text-xs opacity-70">Choose which updates reach this device</div>
                   </div>
                   <button type="button" id="pushNotifToggleBtn" onclick="toggleRolePushNotifications()" role="switch" aria-checked="false"
@@ -1243,26 +1341,29 @@
                 <div class="flex items-center gap-3.5 min-w-0">
                   <div class="w-14 h-14 rounded-full themed-accent-btn flex items-center justify-center overflow-hidden shrink-0 border-2 border-white shadow-xs">
                     <img id="settingsAvatarPreviewImg" src="" alt="Avatar" class="hidden w-full h-full object-cover" />
-                    <span id="settingsAvatarFallbackEmoji" class="text-xl">🐰</span>
+                    <span id="settingsAvatarFallbackEmoji" class="text-xl">
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
+                    </span>
                   </div>
-                  <div class="truncate">
-                    <div id="settingsAvatarTitle" class="font-bold text-sm truncate">Profile Photo</div>
-                    <div data-i18n="autoCompressed" class="text-xs opacity-70">Auto-compressed for fast cloud sync</div>
+                  <div class="min-w-0 flex-1">
+                    <div id="settingsAvatarTitle" class="font-bold text-sm leading-snug">Profile Photo</div>
+                    <div data-i18n="autoCompressed" class="text-xs opacity-70 leading-snug mt-0.5">Auto-compressed for fast cloud sync</div>
                   </div>
                 </div>
                 <div class="flex items-center gap-1.5 shrink-0">
-                  <label data-i18n="uploadBtn" class="px-3.5 py-2 rounded-full themed-secondary-btn font-bold text-xs cursor-pointer active:scale-95 transition">
-                    📷 Upload
+                  <label class="px-3.5 py-2 rounded-full themed-secondary-btn font-bold text-xs cursor-pointer active:scale-95 transition">
+                    <span data-i18n="uploadBtn">Upload</span>
                     <input type="file" accept="image/*" class="hidden" onchange="handleProfileAvatarUpload(event)" />
                   </label>
-                  <button type="button" id="removeAvatarBtn" onclick="removeCurrentProfileAvatar()"
-                    class="hidden w-8 h-8 rounded-full surface-soft font-bold text-xs flex items-center justify-center cursor-pointer">✕</button>
                 </div>
               </div>
 
               <div class="surface-card rounded-[24px] p-5 space-y-3">
                 <div>
-                  <div data-i18n="yourLocalTimeTitle" class="font-bold text-sm">Your local time 🌍</div>
+                  <div class="font-bold text-sm flex items-center gap-1.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-globe"></use></svg>
+                    <span data-i18n="yourLocalTimeTitle">Your local time</span>
+                  </div>
                   <div data-i18n="yourLocalTimeDesc" class="text-xs opacity-70">Optional: let your partner see your current local time.</div>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -1295,20 +1396,26 @@
                     <div data-i18n="sharedSpaceCode" class="text-xs font-bold opacity-70">Shared Space Code</div>
                     <div id="settingsRoomCodeDisplay" class="text-lg font-bold tracking-wider">BUNNY-0000</div>
                   </div>
-                  <span id="settingsSyncStatusBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-full themed-secondary-btn">☁️ Synced</span>
+                  <span id="settingsSyncStatusBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-full themed-secondary-btn">Synced</span>
                 </div>
                 <p data-i18n="shareInviteDesc" class="text-xs opacity-75">Share your invite link or Room Code so your partner connects to this exact space.</p>
                 <div class="grid grid-cols-2 gap-2 pt-1">
-                  <button type="button" onclick="copyInviteLink()" data-i18n="copyInviteBtn"
-                    class="py-2.5 px-3 rounded-2xl themed-accent-btn font-bold text-xs active:scale-95 transition cursor-pointer">🔗 Copy Invite Link</button>
-                  <button type="button" onclick="leaveSpaceToWelcome()" data-i18n="leaveSpaceBtn"
-                    class="py-2.5 px-3 rounded-2xl surface-soft font-bold text-xs active:scale-95 transition cursor-pointer">🚪 Switch / Leave Space</button>
+                  <button type="button" onclick="copyInviteLink()"
+                    class="py-2.5 px-3 rounded-2xl themed-accent-btn font-bold text-xs active:scale-95 transition cursor-pointer">
+                    <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-link"></use></svg>
+                    <span data-i18n="copyInviteBtn">Copy Invite Link</span>
+                  </button>
+                  <button type="button" onclick="leaveSpaceToWelcome()"
+                    class="py-2.5 px-3 rounded-2xl surface-soft font-bold text-xs active:scale-95 transition cursor-pointer">
+                    <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-door"></use></svg>
+                    <span data-i18n="leaveSpaceBtn">Switch / Leave Space</span>
+                  </button>
                 </div>
               </div>
 
               <div class="surface-card rounded-[24px] p-5 flex items-center justify-between gap-3">
                 <div>
-                  <div class="font-bold text-sm" id="settingsRoleTitle">Bunny Mode Active 🐰</div>
+                  <div class="font-bold text-sm" id="settingsRoleTitle">Bunny Mode Active</div>
                   <div class="text-xs opacity-70" id="settingsRoleSubtitle">Unlock Owner Mode with your 4-digit PIN</div>
                 </div>
                 <button type="button" onclick="handleRoleToggle()" id="settingsRoleToggleBtn"
@@ -1317,7 +1424,10 @@
 
               <div id="ownerRoomEditCard" class="hidden surface-card rounded-[24px] p-5 space-y-4">
                 <div class="flex items-center justify-between">
-                  <h3 data-i18n="ownerControlsTitle" class="font-bold text-sm">Owner Controls &amp; Names ♕</h3>
+                  <h3 class="font-bold text-sm flex items-center gap-1.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
+                    <span data-i18n="ownerControlsTitle">Owner Controls &amp; Names</span>
+                  </h3>
                   <span data-i18n="ownerOnlyBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full themed-accent-btn">Owner Only</span>
                 </div>
                 <div>
@@ -1336,8 +1446,11 @@
                   <label data-i18n="ownerPinLabel" class="block text-xs font-bold mb-1.5 opacity-80">4-Digit Owner PIN</label>
                   <input id="settingsOwnerPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="1234" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-widest focus:outline-none" />
                 </div>
-                <button type="button" onclick="saveSettingsFromTab()" data-i18n="saveSettingsBtn"
-                  class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">Save Space Settings 🐾</button>
+                <button type="button" onclick="saveSettingsFromTab()"
+                  class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
+                  <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-check"></use></svg>
+                  <span data-i18n="saveSettingsBtn">Save Space Settings</span>
+                </button>
               </div>
 
               <div class="surface-card rounded-[24px] p-4 space-y-3">
@@ -1374,13 +1487,45 @@
             </div>
           </div>
         </main>
+
+        <main id="view-articles" class="hidden space-y-4 animate-pop">
+          <div>
+            <h2 data-i18n="navArticles" class="text-xl md:text-2xl font-bold">Articles</h2>
+            <p data-i18n="todayArticle" class="text-xs opacity-75 mt-1">Today's article</p>
+          </div>
+          <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl surface-soft">
+            <button type="button" id="articleAudienceDominants" onclick="setArticleAudience('dominants')"
+              data-i18n="articlesForDominants" aria-pressed="true"
+              class="py-2.5 px-3 rounded-xl themed-accent-btn font-bold text-xs transition cursor-pointer">For dominants</button>
+            <button type="button" id="articleAudienceSubmissives" onclick="setArticleAudience('submissives')"
+              data-i18n="articlesForSubmissives" aria-pressed="false"
+              class="py-2.5 px-3 rounded-xl themed-secondary-btn font-bold text-xs transition cursor-pointer">For submissives</button>
+          </div>
+          <section id="mobileDailyArticleContent" class="surface-card rounded-[24px] p-4">
+            <div id="mobileDailyArticleDominants" class="space-y-3"></div>
+          </section>
+          <section id="mobileDailyArticleSubmissiveContent" class="hidden surface-card rounded-[24px] p-4">
+            <div id="mobileDailyArticleSubmissives" class="space-y-3"></div>
+          </section>
+        </main>
+      </div>
+
+        <aside class="hidden xl:block sticky top-24">
+          <section class="surface-card rounded-[24px] p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-heart"></use></svg>
+              <h2 data-i18n="articlesForSubmissives" class="font-bold text-sm">For submissives</h2>
+            </div>
+            <div id="dailyArticleSubmissives" class="space-y-3"></div>
+          </section>
+        </aside>
       </div>
     </div>
   </div>
   
     <!-- Barra de navegación inferior (móvil) -->
   <nav id="bottomNavBar" class="nav-bar md:hidden fixed bottom-0 left-0 right-0 z-30 pb-safe hidden">
-    <div class="max-w-md mx-auto grid grid-cols-5 py-2.5 px-1">
+    <div class="max-w-md mx-auto grid grid-cols-6 py-2.5 px-1">
       <button type="button" onclick="switchTab('home')" id="nav-home" class="flex flex-col items-center justify-center gap-1 py-1 bottom-nav-active transition-colors cursor-pointer">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9.5"/></svg>
         <span data-i18n="navHome" class="text-[10px]">Home</span>
@@ -1396,6 +1541,11 @@
         <span id="navChatBadge" class="hidden absolute top-0.5 right-4 min-w-[16px] h-4 px-1 rounded-full themed-accent-btn text-[9px] font-bold flex items-center justify-center">0</span>
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
         <span data-i18n="navChat" class="text-[10px]">Chat</span>
+      </button>
+
+      <button type="button" onclick="switchTab('articles')" id="nav-articles" class="flex flex-col items-center justify-center gap-1 py-1 opacity-60 font-semibold transition-colors cursor-pointer">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#icon-book"></use></svg>
+        <span data-i18n="navArticles" class="text-[10px]">Articles</span>
       </button>
 
       <button type="button" onclick="switchTab('shop')" id="nav-shop" class="flex flex-col items-center justify-center gap-1 py-1 opacity-60 font-semibold transition-colors cursor-pointer">
@@ -1414,7 +1564,7 @@
   <div id="pointsModal" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4">
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop">
       <div class="flex items-center justify-between">
-        <h3 id="pointsModalTitle" class="text-lg font-bold">Log BunnyPoints 🥕</h3>
+        <h3 id="pointsModalTitle" class="text-lg font-bold">Log BunnyPoints</h3>
         <button type="button" onclick="closeModal('pointsModal')" class="w-8 h-8 rounded-full surface-soft flex items-center justify-center font-bold text-sm cursor-pointer">✕</button>
       </div>
       <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl surface-soft">
@@ -1462,7 +1612,7 @@
   <div id="addTaskModal" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4 overflow-y-auto">
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop my-auto">
       <div class="flex items-center justify-between">
-        <h3 id="addTaskModalTitle" class="text-lg font-bold">New Bunny Task .☘︎ ݁˖</h3>
+        <h3 id="addTaskModalTitle" class="text-lg font-bold">New Bunny Task</h3>
         <button type="button" onclick="closeModal('addTaskModal')" class="w-8 h-8 rounded-full surface-soft flex items-center justify-center font-bold text-sm cursor-pointer">✕</button>
       </div>
       <div class="grid grid-cols-4 gap-2">
@@ -1488,7 +1638,10 @@
       <div class="surface-soft rounded-2xl p-3 space-y-2">
         <div class="flex items-center justify-between">
           <div>
-            <div data-i18n="scheduledTimeLabel" class="text-xs font-bold">Scheduled Time (Optional) ⏰</div>
+            <div class="text-xs font-bold flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-clock"></use></svg>
+              <span data-i18n="scheduledTimeLabel">Scheduled Time (Optional)</span>
+            </div>
             <div id="scheduledTimeDesc" class="text-[11px] opacity-70">Notifies in local time zone</div>
           </div>
           <button type="button" onclick="setScheduledTimePreset('')" data-i18n="clearTimeBtn" class="text-[11px] font-bold themed-highlight-text underline cursor-pointer">Clear time</button>
@@ -1498,7 +1651,10 @@
       <div class="surface-soft rounded-2xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between">
           <div>
-            <div data-i18n="requireProofLabel" class="text-xs font-bold">Require Proof? 📷</div>
+            <div class="text-xs font-bold flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-camera"></use></svg>
+              <span data-i18n="requireProofLabel">Require Proof?</span>
+            </div>
             <div id="requireProofDesc" class="text-[11px] opacity-70">Must attach photo or short video</div>
           </div>
           <button type="button" id="taskRequireProofToggle" onclick="toggleTaskProofSwitch()" role="switch" aria-checked="false"
@@ -1513,7 +1669,10 @@
       </div>
       <div class="flex items-center justify-between px-1">
         <div>
-          <div data-i18n="repeatableLabel" class="text-xs font-bold">Daily / Repeatable Habit 🔄</div>
+          <div class="text-xs font-bold flex items-center gap-1">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-refresh"></use></svg>
+            <span data-i18n="repeatableLabel">Daily / Repeatable Habit</span>
+          </div>
           <div data-i18n="repeatableDesc" class="text-[11px] opacity-70">Easily reset task after approval</div>
         </div>
         <button type="button" id="taskRepeatableToggle" onclick="toggleTaskRepeatableSwitch()" role="switch" aria-checked="true"
@@ -1529,7 +1688,10 @@
   <div id="submitProofModal" class="fixed inset-0 bg-black/40 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4 overflow-y-auto">
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop my-auto">
       <div class="flex items-center justify-between">
-        <h3 data-i18n="attachProofTitle" class="text-lg font-bold">Attach Proof 📷✨</h3>
+        <h3 class="text-lg font-bold flex items-center gap-2">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-camera"></use></svg>
+          <span data-i18n="attachProofTitle">Attach Proof</span>
+        </h3>
         <button type="button" onclick="closeModal('submitProofModal')" class="w-8 h-8 rounded-full surface-soft flex items-center justify-center font-bold text-sm cursor-pointer">✕</button>
       </div>
       <div class="surface-soft rounded-2xl p-3">
@@ -1539,7 +1701,7 @@
       <div>
         <label data-i18n="selectMediaLabel" class="block text-xs font-bold mb-1.5 opacity-80">Select Photo or Short Video (max ~5 sec)</label>
         <label class="w-full py-4 px-3 rounded-2xl border-2 border-dashed flex flex-col items-center justify-center gap-1 cursor-pointer hover:opacity-90 transition" style="border-color: var(--accent-highlight);">
-          <span class="text-2xl">📸</span>
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-camera"></use></svg>
           <span id="proofFileLabelText" data-i18n="tapChooseMedia" class="text-xs font-bold">Tap to choose photo or short video</span>
           <span data-i18n="mediaHint" class="text-[10px] opacity-65">Images auto-compress • Keep videos short (3–5s)</span>
           <input id="proofFileInput" type="file" accept="image/*,video/*" class="hidden" onchange="handleProofFileSelected(event)" />
@@ -1552,9 +1714,12 @@
       </div>
       <div>
         <label data-i18n="optionalNoteLabel" class="block text-xs font-bold mb-1 opacity-80">Optional Note for Owner</label>
-        <input id="proofBunnyNoteInput" type="text" placeholder="e.g. All done! 💧" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+        <input id="proofBunnyNoteInput" type="text" placeholder="e.g. All done!" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
       </div>
-      <button type="button" onclick="confirmSubmitProof()" data-i18n="sendReviewBtn" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">Send for Owner Review ⏳</button>
+      <button type="button" onclick="confirmSubmitProof()" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
+        <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-clock"></use></svg>
+        <span data-i18n="sendReviewBtn">Send for Owner Review</span>
+      </button>
     </div>
   </div>
 
@@ -1562,7 +1727,10 @@
   <div id="reviewTaskModal" class="fixed inset-0 bg-black/45 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4 overflow-y-auto">
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop my-auto">
       <div class="flex items-center justify-between">
-        <h3 data-i18n="reviewSubmissionTitle" class="text-lg font-bold">Review Task Submission ♕</h3>
+        <h3 class="text-lg font-bold flex items-center gap-2">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
+          <span data-i18n="reviewSubmissionTitle">Review Task Submission</span>
+        </h3>
         <button type="button" onclick="closeModal('reviewTaskModal')" class="w-8 h-8 rounded-full surface-soft flex items-center justify-center font-bold text-sm cursor-pointer">✕</button>
       </div>
       <div class="surface-soft rounded-2xl p-3 space-y-1">
@@ -1571,7 +1739,10 @@
         <div id="reviewBunnyNote" class="text-xs font-semibold italic pt-1 hidden"></div>
       </div>
       <div id="reviewMediaBox" class="rounded-2xl overflow-hidden surface-soft p-2.5 text-center">
-        <div id="reviewNoMediaNotice" data-i18n="noAttachmentNotice" class="hidden py-3 text-xs font-semibold opacity-75">✨ No attachment required for this task</div>
+        <div id="reviewNoMediaNotice" class="hidden py-3 text-xs font-semibold opacity-75">
+          <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-sparkle"></use></svg>
+          <span data-i18n="noAttachmentNotice">No attachment required for this task</span>
+        </div>
         <img id="reviewImageDisplay" src="" alt="Submitted proof" onclick="openFullscreenImage(this.src)" class="hidden max-h-60 mx-auto rounded-xl object-contain cursor-zoom-in" />
         <video id="reviewVideoDisplay" controls playsinline class="hidden max-h-60 mx-auto rounded-xl"></video>
         <div id="reviewTapZoomHint" data-i18n="tapZoomHint" class="hidden text-[10px] opacity-65 mt-1">Tap photo to view full screen</div>
@@ -1602,7 +1773,10 @@
   <div id="pinModal" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4">
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop">
       <div class="flex items-center justify-between">
-        <h3 data-i18n="unlockOwnerTitle" class="text-lg font-bold">Unlock Owner Mode 🔐</h3>
+        <h3 class="text-lg font-bold flex items-center gap-2">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-lock"></use></svg>
+          <span data-i18n="unlockOwnerTitle">Unlock Owner Mode</span>
+        </h3>
         <button type="button" onclick="closeModal('pinModal')" class="w-8 h-8 rounded-full surface-soft flex items-center justify-center font-bold text-sm cursor-pointer">✕</button>
       </div>
       <p id="pinModalDesc" class="text-xs opacity-75">Enter this space's 4-digit Owner PIN.</p>
@@ -1610,7 +1784,10 @@
         <label data-i18n="ownerPinLabel" class="block text-xs font-bold mb-1 opacity-80">4-Digit Owner PIN</label>
         <input id="pinUnlockInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" class="w-full px-4 py-3 rounded-2xl themed-input font-bold text-center text-lg tracking-[0.5em] focus:outline-none" />
       </div>
-      <button type="button" onclick="submitOwnerPin()" data-i18n="enterOwnerBtn" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">Enter Owner Mode ♕</button>
+      <button type="button" onclick="submitOwnerPin()" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
+        <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
+        <span data-i18n="enterOwnerBtn">Enter Owner Mode</span>
+      </button>
     </div>
   </div>
 
@@ -1619,7 +1796,10 @@
     <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop max-h-[82vh] flex flex-col">
       <div class="flex items-center justify-between shrink-0">
         <div>
-          <h3 data-i18n="notificationsTitle" class="text-lg font-bold">Notifications 🔔</h3>
+          <h3 class="text-lg font-bold flex items-center gap-2">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bell"></use></svg>
+            <span data-i18n="notificationsTitle">Notifications</span>
+          </h3>
           <p id="alertsRoleSubtitle" class="text-[11px] opacity-70">Alerts for your current mode</p>
         </div>
         <div class="flex items-center gap-1.5">
@@ -1634,7 +1814,10 @@
   <!-- MODAL 9: RESET CONFIRMATION -->
   <div id="resetModal" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
     <div class="surface-card w-full max-w-xs rounded-[28px] p-6 text-center space-y-4 animate-pop">
-      <div id="resetModalEmoji" class="text-3xl">🐰💭</div>
+      <div id="resetModalEmoji" class="flex justify-center gap-2">
+        <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
+        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-chat"></use></svg>
+      </div>
       <h3 id="resetModalTitle" class="text-base font-bold">Reset all BunnyPoints?</h3>
       <p data-i18n="resetModalDesc" class="text-xs opacity-75">This will set the balance back to 0 and restore default tasks &amp; rewards for this space.</p>
       <div class="grid grid-cols-2 gap-2 pt-1">
@@ -1647,19 +1830,27 @@
   <!-- MODAL 10: CONFIRM ANIMAL CHANGE -->
   <div id="confirmAnimalModal" class="fixed inset-0 bg-black/40 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
     <div class="surface-card w-full max-w-xs rounded-[28px] p-6 text-center space-y-4 animate-pop">
-      <div id="confirmAnimalEmoji" class="text-4xl">🐶</div>
+      <div id="confirmAnimalEmoji" class="flex justify-center">
+        <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-dog"></use></svg>
+      </div>
       <h3 id="confirmAnimalTitle" class="text-base font-bold">Switch to PuppyPoints?</h3>
       <p id="confirmAnimalDesc" class="text-xs opacity-75 leading-relaxed">This will update the title, room code example, and signature theme.</p>
       <div class="grid grid-cols-2 gap-2 pt-1">
         <button type="button" onclick="cancelAnimalChange()" data-i18n="cancelBtn" class="py-2.5 rounded-2xl surface-soft font-bold text-xs cursor-pointer">Cancel</button>
-        <button type="button" onclick="confirmAnimalChange()" data-i18n="confirmBtn" class="py-2.5 rounded-2xl themed-accent-btn font-bold text-xs cursor-pointer">Confirm ✨</button>
+        <button type="button" onclick="confirmAnimalChange()" class="py-2.5 rounded-2xl themed-accent-btn font-bold text-xs cursor-pointer">
+          <svg class="inline w-3.5 h-3.5 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-sparkle"></use></svg>
+          <span data-i18n="confirmBtn">Confirm</span>
+        </button>
       </div>
     </div>
   </div>
 
   <!-- TOAST -->
   <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 -translate-y-3">
-    <div id="toastText" class="px-4 py-2.5 rounded-full bg-[#2E3331] text-white text-xs font-bold shadow-lg flex items-center gap-2">✨ Saved!</div>
+    <div class="px-4 py-2.5 rounded-full bg-[#2E3331] text-white text-xs font-bold shadow-lg flex items-center gap-2">
+      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-sparkle"></use></svg>
+      <span id="toastText">Saved!</span>
+    </div>
   </div>
 
   <script type="module" src="./app.js"></script>
