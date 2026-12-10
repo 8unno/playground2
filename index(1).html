@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name='impact-site-verification' value='2c7eba72-4364-4719-bbf3-777aeca53616'>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="impact-site-verification" value="2c7eba72-4364-4719-bbf3-777aeca53616">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BunnyPoints Ი⑅𐑼 Cute Rewards Tracker</title>
-  <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
@@ -507,6 +507,41 @@
       color: var(--accent-highlight);
     }
 
+    .circle-1-bg {
+      background: var(--circle-1);
+    }
+
+    .circle-2-bg {
+      background: var(--circle-2);
+    }
+
+    .circle-3-bg {
+      background: var(--circle-3);
+    }
+
+    .welcome-overlay-bg {
+      background-color: var(--bg-main);
+    }
+
+    .themed-border {
+      border-color: var(--border-soft);
+    }
+
+    .themed-highlight-border {
+      border-color: var(--accent-highlight);
+    }
+
+    .pin-mask {
+      -webkit-text-security: disc;
+      text-security: disc;
+    }
+
+    .chat-panel-size {
+      height: calc(100vh - 180px);
+      min-height: 430px;
+      max-height: 690px;
+    }
+
     .hero-card {
       background: linear-gradient(135deg, var(--hero-grad-start) 0%, var(--hero-grad-end) 100%);
       color: var(--hero-text);
@@ -659,9 +694,9 @@
   </svg>
   <!-- Capa global de círculos asimétricos y adornos flotantes dentro de la habitación -->
   <div id="roomAsymmetricCircles" class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-    <div class="asym-circle w-64 h-60 md:w-96 md:h-88 -top-16 -left-16" style="background: var(--circle-1);"></div>
-    <div class="asym-circle asym-circle-alt w-72 h-68 md:w-[26rem] md:h-[24rem] top-1/3 -right-24" style="background: var(--circle-2);"></div>
-    <div class="asym-circle w-56 h-52 md:w-80 md:h-76 -bottom-14 left-6 md:left-24" style="background: var(--circle-3);"></div>
+    <div class="asym-circle circle-1-bg w-64 h-60 md:w-96 md:h-88 -top-16 -left-16"></div>
+    <div class="asym-circle asym-circle-alt circle-2-bg w-72 h-68 md:w-[26rem] md:h-[24rem] top-1/3 -right-24"></div>
+    <div class="asym-circle circle-3-bg w-56 h-52 md:w-80 md:h-76 -bottom-14 left-6 md:left-24"></div>
 
     <svg class="absolute top-14 right-6 md:right-16 w-6 h-6 md:w-8 md:h-8 text-[#FFCCA8] opacity-65 animate-float-slow" viewBox="0 0 24 24" fill="currentColor">
       <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/>
@@ -679,11 +714,11 @@
   </div>
 
   <!-- Pantalla inicial (Welcome Page) con círculos asimétricos propios -->
-  <div id="welcomeOverlay" class="fixed inset-0 z-40 overflow-y-auto px-5 py-8 md:py-12 flex items-center justify-center" style="background-color: var(--bg-main);">
+  <div id="welcomeOverlay" class="welcome-overlay-bg fixed inset-0 z-40 overflow-y-auto px-5 py-8 md:py-12 flex items-center justify-center">
     <div id="welcomeAsymmetricCircles" class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-      <div class="asym-circle w-72 h-68 md:w-[28rem] md:h-[26rem] -top-20 -right-20" style="background: var(--circle-1);"></div>
-      <div class="asym-circle asym-circle-alt w-64 h-60 md:w-96 md:h-88 bottom-8 -left-20" style="background: var(--circle-2);"></div>
-      <div class="asym-circle w-44 h-40 md:w-64 md:h-60 top-1/2 right-10 opacity-75" style="background: var(--circle-3);"></div>
+      <div class="asym-circle circle-1-bg w-72 h-68 md:w-[28rem] md:h-[26rem] -top-20 -right-20"></div>
+      <div class="asym-circle asym-circle-alt circle-2-bg w-64 h-60 md:w-96 md:h-88 bottom-8 -left-20"></div>
+      <div class="asym-circle circle-3-bg w-44 h-40 md:w-64 md:h-60 top-1/2 right-10 opacity-75"></div>
     </div>
 
     <div class="w-full max-w-md md:max-w-3xl space-y-6 relative z-10 animate-pop my-auto">
@@ -741,27 +776,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
-        <div class="surface-card rounded-[28px] p-5 md:p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2.5">
-            <div class="flex items-center justify-between">
-              <h2 id="welcomeJoinTitle" data-i18n="joinExistingSpace" class="font-bold text-base md:text-lg">Join Existing Space ഒ·˚</h2>
-              <span data-i18n="partnerBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full themed-secondary-btn">Partner</span>
-            </div>
-            <p id="welcomeJoinDesc" class="text-xs md:text-sm opacity-75 leading-relaxed">
-              Enter the Room Code shared by your partner to connect to your shared Bunny Space in real time across phones, tablets, or PC.
-            </p>
-          </div>
-          <div class="flex gap-2 pt-2">
-            <input autocomplete="off" id="welcomeJoinCodeInput" type="text" placeholder="BUNNY-1234"
-              class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm uppercase tracking-wider focus:outline-none" />
-            <button type="button" onclick="handleWelcomeJoin()" data-i18n="joinBtn"
-              class="px-5 py-2.5 rounded-2xl themed-secondary-btn font-bold text-sm shrink-0 active:scale-95 transition cursor-pointer">
-              Join
-            </button>
-          </div>
-        </div>
-
-        <div class="surface-card rounded-[28px] p-5 md:p-6 space-y-3.5">
+        <form autocomplete="off" onsubmit="event.preventDefault(); handleWelcomeCreate();" class="surface-card rounded-[28px] p-5 md:p-6 space-y-3.5">
           <div class="flex items-center justify-between">
             <h2 id="welcomeCreateTitle" class="font-bold text-base md:text-lg">Create a New Space</h2>
             <span data-i18n="newBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full themed-accent-btn">New</span>
@@ -770,37 +785,54 @@
           <div class="grid grid-cols-2 gap-2.5">
             <div>
               <label id="welcomeAnimalNameLabel" class="block text-xs font-bold mb-1 opacity-80">Bunny Name</label>
-              <input autocomplete="off" id="welcomeBunnyNameInput" type="text" value="" placeholder="BunBun"
-                class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+              <input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" id="welcomeBunnyNameInput" type="text" value="" placeholder="BunBun"
+                class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
             </div>
             <div>
               <label data-i18n="ownerTitleLabel" class="block text-xs font-bold mb-1 opacity-80">Owner Title</label>
-              <input autocomplete="off" id="welcomeOwnerTitleInput" type="text" value="" data-i18n-placeholder="ownerPlaceholder" placeholder="Owner"
-                class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+              <input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" id="welcomeOwnerTitleInput" type="text" value="" data-i18n-placeholder="ownerPlaceholder" placeholder="Owner"
+                class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
             </div>
           </div>
 
           <div>
-            <label data-i18n="ownerPinSetupLabel" class="block text-xs font-bold mb-1 opacity-80">4-Digit Owner PIN (protects tasks & points)</label>
-            <input autocomplete="one-time-code" id="welcomeOwnerPinInput" type="password" inputmode="numeric" maxlength="4" value="" placeholder="1234"
-              class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-widest focus:outline-none" />
+            <label data-i18n="ownerPinSetupLabel" class="block text-xs font-bold mb-1 opacity-80">4-Digit Owner PIN (protects tasks &amp; points)</label>
+            <input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" id="welcomeOwnerPinInput" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" value="" placeholder="1234"
+              class="pin-mask w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-widest focus:outline-none">
           </div>
 
-          <button type="button" onclick="handleWelcomeCreate()" data-i18n="createSpaceBtn"
+          <button type="submit" data-i18n="createSpaceBtn"
             class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
-            Create Space & Get Room Code ☆
+            Create Space &amp; Get Room Code ☆
           </button>
-        </div>
+        </form>
+
+        <form autocomplete="on" onsubmit="event.preventDefault(); handleWelcomeJoin();" class="surface-card rounded-[28px] p-5 md:p-6 space-y-3.5">
+          <div>
+            <h2 data-i18n="joinExistingSpace" class="font-bold text-base md:text-lg">Join Existing Space</h2>
+            <p id="welcomeJoinDesc" class="text-xs opacity-75 mt-1">Enter the Room Code shared by your partner.</p>
+          </div>
+          <div>
+            <label for="welcomeJoinCodeInput" class="block text-xs font-bold mb-1 opacity-80">Room Code</label>
+            <input id="welcomeJoinCodeInput" name="roomCode" type="text" autocomplete="on" autocapitalize="characters" spellcheck="false"
+              placeholder="BUNNY-1234"
+              class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-wider focus:outline-none">
+          </div>
+          <button type="submit" data-i18n="joinBtn"
+            class="w-full py-3 rounded-2xl themed-secondary-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
+            Join
+          </button>
+        </form>
+      </div>
       </div>
     </div>
-  </div>
-  
+
     <!-- Contenedor principal de la app -->
   <div id="mainAppContainer" class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 relative z-10 hidden">
     <div class="flex flex-col gap-4 lg:gap-6">
 
       <!-- Navegación horizontal para tablet y escritorio -->
-      <aside id="topNavigationBar" class="flex items-center gap-1 md:gap-2 sticky top-2 z-20 side-rail rounded-[24px] p-2 !pr-4 md:p-3 md:!pr-7">
+      <aside id="topNavigationBar" aria-label="Primary navigation" class="flex items-center gap-1 md:gap-2 sticky top-2 z-20 side-rail rounded-[24px] p-2 !pr-4 md:p-3 md:!pr-7">
         <div class="-ml-1 flex items-center gap-2 px-1 pt-1 md:gap-3 md:px-2">
           <div id="sideBrandEmoji" class="w-10 h-10 rounded-2xl themed-accent-btn flex items-center justify-center shadow-xs shrink-0">
             <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
@@ -812,11 +844,11 @@
           </button>
           <div class="min-w-0 hidden lg:block">
             <div id="sideBrandTitle" class="font-bold text-base leading-tight truncate">BunnyPoints Ი⑅𐑼</div>
-            <div data-i18n="rewardsAndTasks" class="text-[11px] opacity-70 truncate">Rewards & Tasks</div>
+            <div data-i18n="rewardsAndTasks" class="text-[11px] opacity-70 truncate">Rewards &amp; Tasks</div>
           </div>
         </div>
 
-        <nav class="hidden md:flex flex-1 items-center gap-1 overflow-x-auto">
+        <nav aria-label="Main sections" class="hidden md:flex flex-1 items-center gap-1 overflow-x-auto">
           <button type="button" onclick="switchTab('home')" id="side-nav-home"
             class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl side-nav-active text-sm transition cursor-pointer">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9.5"/></svg>
@@ -825,19 +857,19 @@
 
           <button type="button" onclick="switchTab('tasks')" id="side-nav-tasks"
             class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
-            <div class="flex items-center gap-3">
+            <span class="flex items-center gap-3">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
               <span data-i18n="navTasks">Tasks</span>
-            </div>
+            </span>
             <span id="sideNavTasksBadge" class="hidden min-w-[20px] h-5 px-1.5 rounded-full themed-accent-btn text-[11px] font-bold flex items-center justify-center">0</span>
           </button>
 
           <button type="button" onclick="switchTab('chat')" id="side-nav-chat"
             class="shrink-0 flex items-center gap-2 px-3 py-2 rounded-2xl opacity-75 font-semibold text-sm transition cursor-pointer">
-            <div class="flex items-center gap-3">
+            <span class="flex items-center gap-3">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               <span data-i18n="navChat">Chat</span>
-            </div>
+            </span>
             <span id="sideNavChatBadge" class="hidden min-w-[20px] h-5 px-1.5 rounded-full themed-accent-btn text-[11px] font-bold flex items-center justify-center">0</span>
           </button>
 
@@ -865,7 +897,7 @@
           </button>
         </nav>
 
-        <div class="ml-auto flex items-center gap-1 md:gap-2 pl-1 md:pl-3 border-l shrink-0" style="border-color: var(--border-soft);">
+        <div class="themed-border ml-auto flex items-center gap-1 md:gap-2 pl-1 md:pl-3 border-l shrink-0">
           <button type="button" id="headerRoleBtn" onclick="handleRoleToggle()"
             class="min-w-0 px-1.5 md:px-4 py-2 rounded-full surface-card text-[11px] lg:text-sm font-bold flex items-center gap-1 md:gap-1.5 active:scale-95 transition-transform cursor-pointer">
             <span id="headerRoleEmoji" class="w-4 h-4 shrink-0">
@@ -886,7 +918,7 @@
           <button type="button" onclick="handleProfileBadgeClick()" aria-label="Profile & Space"
             class="w-9 h-9 md:w-11 md:h-11 rounded-full themed-accent-btn border-2 border-white shadow-sm flex items-center justify-center active:scale-90 transition-transform relative shrink-0 cursor-pointer">
             <span class="w-full h-full rounded-full overflow-hidden flex items-center justify-center">
-              <img id="headerProfileImg" src="" alt="Profile" class="hidden w-full h-full object-cover" />
+              <img id="headerProfileImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Profile" class="hidden w-full h-full object-cover">
               <svg id="headerDefaultPawIcon" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <ellipse cx="12" cy="15.5" rx="4.3" ry="3.3"/><circle cx="6.8" cy="10.8" r="1.7"/><circle cx="10.1" cy="8.4" r="1.8"/><circle cx="13.9" cy="8.4" r="1.8"/><circle cx="17.2" cy="10.8" r="1.7"/>
               </svg>
@@ -895,7 +927,7 @@
           </button>
         </div>
 
-        <div class="hidden 2xl:flex items-center gap-2 pl-3 border-l" style="border-color: var(--border-soft);">
+        <div class="themed-border hidden 2xl:flex items-center gap-2 pl-3 border-l">
           <span id="sideSyncDot" class="w-2 h-2 rounded-full bg-[#5EB589]"></span>
           <button type="button" onclick="copyRoomCode()"
             class="py-2 px-3 rounded-2xl surface-soft text-xs font-bold flex items-center gap-2 active:scale-95 transition cursor-pointer">
@@ -909,7 +941,7 @@
       </aside>
 
       <div class="grid xl:grid-cols-[minmax(180px,1fr)_minmax(0,4fr)_minmax(180px,1fr)] items-start gap-4 xl:gap-6">
-        <aside class="hidden xl:block sticky top-24">
+        <aside aria-label="Daily articles for dominants" class="hidden xl:block sticky top-24">
           <section class="surface-card rounded-[24px] p-4 space-y-3">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
@@ -920,7 +952,7 @@
         </aside>
 
       <!-- Columna de contenido principal -->
-      <div class="min-w-0">
+      <main class="min-w-0">
 
         <header class="flex items-center justify-between gap-2 mb-4 md:mb-6">
           <div class="min-w-0">
@@ -960,7 +992,7 @@
         </div>
 
         <!-- TAB 1: HOME -->
-        <main id="view-home" class="space-y-6 animate-pop">
+        <section id="view-home" class="space-y-6 animate-pop">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             <div class="lg:col-span-7 space-y-6">
               <div class="relative pt-11">
@@ -995,7 +1027,7 @@
                   </div>
                 </div>
               </div>
-              
+
               <section>
                 <div class="flex items-center justify-between mb-3">
                   <div class="flex items-center gap-2">
@@ -1014,6 +1046,15 @@
             </div>
 
             <div class="lg:col-span-5 space-y-6">
+              <section>
+                <div class="flex items-center justify-between mb-3">
+                  <h2 data-i18n="navShop" class="text-lg font-bold flex items-center gap-1.5">Shop</h2>
+                  <button type="button" onclick="switchTab('shop')" data-i18n="seeAll"
+                    class="text-sm font-bold themed-highlight-text hover:opacity-80 transition cursor-pointer">See all</button>
+                </div>
+                <div id="homeShopPreview" class="space-y-2.5"></div>
+              </section>
+
               <div class="flex items-center justify-between gap-3 lg:flex-col lg:items-end lg:gap-1.5">
                 <p data-i18n="donationMessage" class="text-[11px] lg:text-xs font-semibold opacity-75 text-left lg:text-right">
                   Enjoying the space? Consider helping me out (｡•̀ᴗ-)✧
@@ -1034,15 +1075,6 @@
 
               <section>
                 <div class="flex items-center justify-between mb-3">
-                  <h2 data-i18n="navShop" class="text-lg font-bold flex items-center gap-1.5">Shop</h2>
-                  <button type="button" onclick="switchTab('shop')" data-i18n="seeAll"
-                    class="text-sm font-bold themed-highlight-text hover:opacity-80 transition cursor-pointer">See all</button>
-                </div>
-                <div id="homeShopPreview" class="space-y-2.5"></div>
-              </section>
-
-              <section>
-                <div class="flex items-center justify-between mb-3">
                   <h2 class="text-lg font-bold flex items-center gap-1.5">
                     <span data-i18n="latestActivity">Latest activity</span>
                     <span data-i18n="recentBadge" class="text-xs font-semibold px-2 py-0.5 rounded-full themed-secondary-btn">recent</span>
@@ -1058,7 +1090,7 @@
                 <div class="surface-card rounded-[24px] p-4 flex items-center justify-between gap-2">
                   <div class="flex items-center gap-3.5 min-w-0">
                     <div class="relative w-12 h-12 rounded-full themed-secondary-btn flex items-center justify-center shrink-0">
-                      <img id="partnerCardAvatarImg" src="" alt="Partner" class="hidden w-full h-full object-cover rounded-full" />
+                      <img id="partnerCardAvatarImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Partner" class="hidden w-full h-full object-cover rounded-full">
                       <svg id="partnerCardDefaultPaw" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
                         <ellipse cx="12" cy="15.5" rx="4.3" ry="3.3"/><circle cx="6.8" cy="10.8" r="1.7"/><circle cx="10.1" cy="8.4" r="1.8"/><circle cx="13.9" cy="8.4" r="1.8"/><circle cx="17.2" cy="10.8" r="1.7"/>
                       </svg>
@@ -1071,16 +1103,15 @@
                     </div>
                   </div>
                   <button type="button" id="partnerCardActionBtn" onclick="handleRoleToggle()"
-                    class="px-4 py-2 rounded-full border-2 themed-highlight-text font-bold text-xs active:scale-95 transition shrink-0 cursor-pointer"
-                    style="border-color: var(--accent-highlight);">Owner Mode</button>
+                    class="themed-highlight-border px-4 py-2 rounded-full border-2 themed-highlight-text font-bold text-xs active:scale-95 transition shrink-0 cursor-pointer">Owner Mode</button>
                 </div>
               </section>
             </div>
           </div>
-        </main>
+        </section>
 
         <!-- TAB 2: TASKS -->
-        <main id="view-tasks" class="hidden space-y-4 animate-pop">
+        <section id="view-tasks" class="hidden space-y-4 animate-pop">
           <div class="flex items-center justify-between gap-2">
             <div>
               <h2 id="tasksTabTitle" class="text-xl md:text-2xl font-bold">Bunny Tasks ✿</h2>
@@ -1099,15 +1130,15 @@
           </div>
 
           <div id="fullTasksList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
-        </main>
+        </section>
 
         <!-- TAB 3: CHAT -->
-        <main id="view-chat" class="hidden space-y-4 animate-pop">
-          <div class="surface-card rounded-[28px] overflow-hidden flex flex-col" style="height: calc(100vh - 180px); min-height: 430px; max-height: 690px;">
-            <div class="px-4 py-3.5 border-b flex items-center justify-between gap-2" style="border-color: var(--border-soft);">
+        <section id="view-chat" class="hidden space-y-4 animate-pop">
+          <div class="chat-panel-size surface-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="themed-border px-4 py-3.5 border-b flex items-center justify-between gap-2">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="relative w-10 h-10 rounded-full themed-secondary-btn flex items-center justify-center shrink-0">
-                  <img id="chatHeaderAvatarImg" src="" alt="Partner" class="hidden w-full h-full object-cover rounded-full" />
+                  <img id="chatHeaderAvatarImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Partner" class="hidden w-full h-full object-cover rounded-full">
                   <span id="chatHeaderAvatarEmoji" class="text-base">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
                   </span>
@@ -1124,19 +1155,19 @@
 
             <div id="chatMessagesContainer" class="flex-1 overflow-y-auto p-4 space-y-2.5 flex flex-col"></div>
 
-            <form onsubmit="event.preventDefault(); sendChatMessage();" class="p-3 border-t flex items-center gap-2" style="border-color: var(--border-soft);">
-              <input id="chatMessageInput" type="text" maxlength="400" data-i18n-placeholder="chatPlaceholder" placeholder="Write a cute message..."
-                class="flex-1 px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+            <form onsubmit="event.preventDefault(); sendChatMessage();" class="themed-border p-3 border-t flex items-center gap-2">
+              <input id="chatMessageInput" type="text" maxlength="400" data-i18n-placeholder="chatPlaceholder" placeholder="Write a cute message..." autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" name="chat_msg_no_autofill"
+                class="flex-1 px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
               <button type="submit"
                 class="px-4 py-2.5 rounded-2xl themed-accent-btn font-bold text-xs shrink-0 active:scale-95 transition cursor-pointer">
                 <svg class="inline w-3.5 h-3.5 mr-1 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-heart"></use></svg><span data-i18n="sendBtn">Send</span>
               </button>
             </form>
           </div>
-        </main>
+        </section>
 
         <!-- TAB 4: LEDGER -->
-        <main id="view-ledger" class="hidden space-y-4 animate-pop">
+        <section id="view-ledger" class="hidden space-y-4 animate-pop">
           <div class="flex items-center justify-between">
             <div>
               <h2 id="ledgerTabTitle" class="text-xl md:text-2xl font-bold">Points Ledger</h2>
@@ -1150,10 +1181,10 @@
             <button type="button" id="clearHistoryBtn" onclick="clearHistory()" data-i18n="clearHistoryBtn"
               class="hidden text-xs font-bold themed-highlight-text underline cursor-pointer">Clear activity history</button>
           </div>
-        </main>
+        </section>
 
         <!-- TAB 5: SHOP -->
-        <main id="view-shop" class="hidden space-y-4 animate-pop">
+        <section id="view-shop" class="hidden space-y-4 animate-pop">
           <div class="flex items-center justify-between">
             <div>
               <h2 data-i18n="ownersShopTitle" class="text-xl md:text-2xl font-bold">Owner's Shop ݁ ˖Ი𐑼⋆</h2>
@@ -1206,14 +1237,12 @@
         id="punishmentEmojiInput"
         value="🥀"
         maxlength="4"
-        class="w-14 surface-soft rounded-xl px-2.5 py-2 text-center text-base font-bold outline-none"
-      />
+        class="w-14 surface-soft rounded-xl px-2.5 py-2 text-center text-base font-bold outline-none">
       <input
         type="text"
         id="punishmentTitleInput"
         placeholder="e.g. No sweet treats today"
-        class="flex-1 surface-soft rounded-xl px-3.5 py-2 text-xs md:text-sm font-semibold outline-none"
-      />
+        class="flex-1 surface-soft rounded-xl px-3.5 py-2 text-xs md:text-sm font-semibold outline-none">
       <button
         type="button"
         onclick="submitNewPunishment()"
@@ -1273,10 +1302,10 @@
           </div>
 
           <div id="fullShopList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
-        </main>
+        </section>
 
         <!-- TAB 6: SETTINGS -->
-        <main id="view-settings" class="hidden space-y-5 animate-pop">
+        <section id="view-settings" class="hidden space-y-5 animate-pop">
           <div>
             <h2 data-i18n="settingsTitle" class="text-xl md:text-2xl font-bold">Settings ⋆˙⟡</h2>
             <p data-i18n="settingsSubtitle" class="text-xs opacity-75">Shared space, notifications, Owner Mode &amp; theme</p>
@@ -1303,32 +1332,33 @@
                     <div id="pushNotifCardSubtitle" class="text-xs opacity-70">Choose which updates reach this device</div>
                   </div>
                   <button type="button" id="pushNotifToggleBtn" onclick="toggleRolePushNotifications()" role="switch" aria-checked="false"
+                    aria-label="Enable push notifications"
                     class="w-12 h-7 rounded-full themed-toggle-off p-1 transition-colors flex items-center shrink-0 cursor-pointer">
                     <span id="pushNotifToggleKnob" class="w-5 h-5 rounded-full bg-white shadow-xs transition-transform"></span>
                   </button>
                 </div>
 
-                <div class="space-y-2 pt-2 border-t" style="border-color: var(--border-soft);">
+                <div class="themed-border space-y-2 pt-2 border-t">
                   <div data-i18n="notifyWhen" class="text-[11px] font-bold opacity-70">Notify this device when:</div>
                   <label class="flex items-center justify-between text-xs font-semibold cursor-pointer py-0.5">
                     <span id="pushPrefTasksLabel">Tasks completed / reviewed</span>
-                    <input id="pushPrefTasks" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer" />
+                    <input id="pushPrefTasks" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer">
                   </label>
                   <label class="flex items-center justify-between text-xs font-semibold cursor-pointer py-0.5">
                     <span data-i18n="prefNewTasks">New tasks added</span>
-                    <input id="pushPrefAddedTasks" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer" />
+                    <input id="pushPrefAddedTasks" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer">
                   </label>
                   <label class="flex items-center justify-between text-xs font-semibold cursor-pointer py-0.5">
                     <span data-i18n="prefPoints">Rewards &amp; penalties (+/- pts)</span>
-                    <input id="pushPrefPoints" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer" />
+                    <input id="pushPrefPoints" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer">
                   </label>
                   <label class="flex items-center justify-between text-xs font-semibold cursor-pointer py-0.5">
                     <span data-i18n="prefRedeems">Shop redeems</span>
-                    <input id="pushPrefRedeems" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer" />
+                    <input id="pushPrefRedeems" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer">
                   </label>
                   <label class="flex items-center justify-between text-xs font-semibold cursor-pointer py-0.5">
                     <span data-i18n="prefChat">New Chat messages</span>
-                    <input id="pushPrefChat" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer" />
+                    <input id="pushPrefChat" type="checkbox" checked onchange="saveRolePushPreferences(true)" class="w-4 h-4 accent-[#588B76] cursor-pointer">
                   </label>
                 </div>
 
@@ -1340,7 +1370,7 @@
               <div class="surface-card rounded-[24px] p-5 flex items-center justify-between gap-3">
                 <div class="flex items-center gap-3.5 min-w-0">
                   <div class="w-14 h-14 rounded-full themed-accent-btn flex items-center justify-center overflow-hidden shrink-0 border-2 border-white shadow-xs">
-                    <img id="settingsAvatarPreviewImg" src="" alt="Avatar" class="hidden w-full h-full object-cover" />
+                    <img id="settingsAvatarPreviewImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Avatar" class="hidden w-full h-full object-cover">
                     <span id="settingsAvatarFallbackEmoji" class="text-xl">
                       <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-bunny"></use></svg>
                     </span>
@@ -1353,7 +1383,7 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                   <label class="px-3.5 py-2 rounded-full themed-secondary-btn font-bold text-xs cursor-pointer active:scale-95 transition">
                     <span data-i18n="uploadBtn">Upload</span>
-                    <input type="file" accept="image/*" class="hidden" onchange="handleProfileAvatarUpload(event)" />
+                    <input type="file" accept="image/*" class="hidden" onchange="handleProfileAvatarUpload(event)">
                   </label>
                 </div>
               </div>
@@ -1367,11 +1397,11 @@
                   <div data-i18n="yourLocalTimeDesc" class="text-xs opacity-70">Optional: let your partner see your current local time.</div>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  <input id="profileCountryInput" type="text" data-i18n-placeholder="countryPlaceholder" placeholder="Country (optional)" class="w-full px-3.5 py-2 rounded-2xl themed-input text-xs font-semibold focus:outline-none" />
-                  <input id="profileCityInput" type="text" data-i18n-placeholder="cityPlaceholder" placeholder="City (optional)" class="w-full px-3.5 py-2 rounded-2xl themed-input text-xs font-semibold focus:outline-none" />
+                  <input id="profileCountryInput" type="text" data-i18n-placeholder="countryPlaceholder" placeholder="Country (optional)" class="w-full px-3.5 py-2 rounded-2xl themed-input text-xs font-semibold focus:outline-none">
+                  <input id="profileCityInput" type="text" data-i18n-placeholder="cityPlaceholder" placeholder="City (optional)" class="w-full px-3.5 py-2 rounded-2xl themed-input text-xs font-semibold focus:outline-none">
                 </div>
                 <select id="profileTimezoneInput" class="w-full px-3.5 py-2.5 rounded-2xl themed-input text-xs font-semibold focus:outline-none">
-                  <option value="">Choose time zone</option>
+                  <option value="" data-i18n="chooseTimeZone">Choose time zone</option>
                   <option value="America/Argentina/Buenos_Aires">Argentina / Buenos Aires (GMT-3)</option>
                   <option value="America/Mexico_City">Mexico City (CST/CDT)</option>
                   <option value="America/Bogota">Bogotá / Lima (GMT-5)</option>
@@ -1432,19 +1462,19 @@
                 </div>
                 <div>
                   <label id="settingsAnimalNameLabel" class="block text-xs font-bold mb-1.5 opacity-80">Bunny Name</label>
-                  <input id="settingsUserNameInput" type="text" placeholder="e.g. BunBun" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+                  <input id="settingsUserNameInput" type="text" placeholder="e.g. BunBun" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
                 </div>
                 <div>
                   <label data-i18n="ownerGreetingLabel" class="block text-xs font-bold mb-1.5 opacity-80">Owner Title (Greeting Name)</label>
-                  <input id="settingsPartnerNameInput" type="text" data-i18n-placeholder="egOwner" placeholder="e.g. Owner" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+                  <input id="settingsPartnerNameInput" type="text" data-i18n-placeholder="egOwner" placeholder="e.g. Owner" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
                 </div>
                 <div>
                   <label data-i18n="ownerSubtitleLabel" class="block text-xs font-bold mb-1.5 opacity-80">Owner Subtitle</label>
-                  <input id="settingsPartnerRoleInput" type="text" data-i18n-placeholder="egCaretaker" placeholder="e.g. Caretaker" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+                  <input id="settingsPartnerRoleInput" type="text" data-i18n-placeholder="egCaretaker" placeholder="e.g. Caretaker" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
                 </div>
                 <div>
                   <label data-i18n="ownerPinLabel" class="block text-xs font-bold mb-1.5 opacity-80">4-Digit Owner PIN</label>
-                  <input id="settingsOwnerPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="1234" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-widest focus:outline-none" />
+                  <input id="settingsOwnerPinInput" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" data-form-type="other" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="1234" class="pin-mask w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm tracking-widest focus:outline-none">
                 </div>
                 <button type="button" onclick="saveSettingsFromTab()"
                   class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
@@ -1465,7 +1495,7 @@
                   <span data-i18n="colorTheme" class="font-bold text-sm">Color Theme</span>
                   <select id="settingsPaletteSelect" onchange="setThemePalette(this.value)" class="px-3 py-1.5 rounded-xl themed-input font-bold text-xs focus:outline-none cursor-pointer"></select>
                 </div>
-                <div class="flex items-center justify-between pt-1 border-t" style="border-color: var(--border-soft);">
+                <div class="themed-border flex items-center justify-between pt-1 border-t">
                   <div>
                     <div data-i18n="dayNightMode" class="font-bold text-sm">Day / Night Mode</div>
                     <div id="themeModeLabel" class="text-xs opacity-70">Pastel Pink (Day)</div>
@@ -1481,14 +1511,13 @@
                   <div data-i18n="resetSpaceDesc" class="text-xs opacity-70">Reset points to 0 &amp; restore defaults</div>
                 </div>
                 <button type="button" onclick="openConfirmResetModal()" data-i18n="resetBtn"
-                  class="px-4 py-2 rounded-full border themed-highlight-text font-bold text-xs active:scale-95 transition cursor-pointer"
-                  style="border-color: var(--accent-highlight);">Reset</button>
+                  class="themed-highlight-border px-4 py-2 rounded-full border themed-highlight-text font-bold text-xs active:scale-95 transition cursor-pointer">Reset</button>
               </div>
             </div>
           </div>
-        </main>
+        </section>
 
-        <main id="view-articles" class="hidden space-y-4 animate-pop">
+        <section id="view-articles" class="hidden space-y-4 animate-pop">
           <div>
             <h2 data-i18n="navArticles" class="text-xl md:text-2xl font-bold">Articles</h2>
             <p data-i18n="todayArticle" class="text-xs opacity-75 mt-1">Today's article</p>
@@ -1507,10 +1536,10 @@
           <section id="mobileDailyArticleSubmissiveContent" class="hidden surface-card rounded-[24px] p-4">
             <div id="mobileDailyArticleSubmissives" class="space-y-3"></div>
           </section>
-        </main>
-      </div>
+        </section>
+      </main>
 
-        <aside class="hidden xl:block sticky top-24">
+        <aside aria-label="Daily articles for submissives" class="hidden xl:block sticky top-24">
           <section class="surface-card rounded-[24px] p-4 space-y-3">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-heart"></use></svg>
@@ -1522,9 +1551,9 @@
       </div>
     </div>
   </div>
-  
+
     <!-- Barra de navegación inferior (móvil) -->
-  <nav id="bottomNavBar" class="nav-bar md:hidden fixed bottom-0 left-0 right-0 z-30 pb-safe hidden">
+  <nav id="bottomNavBar" aria-label="Mobile navigation" class="nav-bar md:hidden fixed bottom-0 left-0 right-0 z-30 pb-safe hidden">
     <div class="max-w-md mx-auto grid grid-cols-6 py-2.5 px-1">
       <button type="button" onclick="switchTab('home')" id="nav-home" class="flex flex-col items-center justify-center gap-1 py-1 bottom-nav-active transition-colors cursor-pointer">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9.5"/></svg>
@@ -1573,11 +1602,11 @@
       </div>
       <div>
         <label data-i18n="amountLabel" class="block text-xs font-bold mb-1 opacity-80">Amount</label>
-        <input id="pointsAmountInput" type="number" min="1" value="15" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-base focus:outline-none" />
+        <input id="pointsAmountInput" type="number" min="1" value="15" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-base focus:outline-none">
       </div>
       <div>
         <label data-i18n="noteReasonLabel" class="block text-xs font-bold mb-1 opacity-80">Note / Reason</label>
-        <input id="pointsReasonInput" type="text" data-i18n-placeholder="egReason" placeholder="e.g. Finished chores, Extra cute today!" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+        <input id="pointsReasonInput" type="text" data-i18n-placeholder="egReason" placeholder="e.g. Finished chores, Extra cute today!" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
       </div>
       <button type="button" onclick="submitPointsModal()" data-i18n="confirmPointsBtn" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">Confirm Points ⋆˙⟡</button>
     </div>
@@ -1593,16 +1622,16 @@
       <div class="grid grid-cols-4 gap-2">
         <div class="col-span-1">
           <label data-i18n="iconLabel" class="block text-xs font-bold mb-1 opacity-80">Icon</label>
-          <input id="rewardEmojiInput" type="text" value="🍓" maxlength="2" class="w-full px-2 py-2.5 text-center rounded-2xl themed-input font-bold text-base focus:outline-none" />
+          <input id="rewardEmojiInput" type="text" value="🍓" maxlength="2" class="w-full px-2 py-2.5 text-center rounded-2xl themed-input font-bold text-base focus:outline-none">
         </div>
         <div class="col-span-3">
           <label data-i18n="rewardTitleLabel" class="block text-xs font-bold mb-1 opacity-80">Reward Title</label>
-          <input id="rewardTitleInput" type="text" data-i18n-placeholder="egReward" placeholder="e.g. Strawberry Matcha" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+          <input id="rewardTitleInput" type="text" data-i18n-placeholder="egReward" placeholder="e.g. Strawberry Matcha" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
         </div>
       </div>
       <div>
         <label id="rewardCostLabel" class="block text-xs font-bold mb-1 opacity-80">Cost (BunnyPoints)</label>
-        <input id="rewardCostInput" type="number" min="1" value="50" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none" />
+        <input id="rewardCostInput" type="number" min="1" value="50" class="w-full px-4 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none">
       </div>
       <button type="button" onclick="submitNewReward()" data-i18n="addToShopBtn" class="w-full py-3 rounded-2xl themed-secondary-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">Add to the Shop</button>
     </div>
@@ -1618,21 +1647,21 @@
       <div class="grid grid-cols-4 gap-2">
         <div class="col-span-1">
           <label data-i18n="iconLabel" class="block text-xs font-bold mb-1 opacity-80">Icon</label>
-          <input id="taskEmojiInput" type="text" value="💧" maxlength="2" class="w-full px-2 py-2.5 text-center rounded-2xl themed-input font-bold text-base focus:outline-none" />
+          <input id="taskEmojiInput" type="text" value="💧" maxlength="2" class="w-full px-2 py-2.5 text-center rounded-2xl themed-input font-bold text-base focus:outline-none">
         </div>
         <div class="col-span-3">
           <label data-i18n="taskDescLabel" class="block text-xs font-bold mb-1 opacity-80">Task Description</label>
-          <input id="taskTitleInput" type="text" data-i18n-placeholder="egTask" placeholder="e.g. Lunch or Paint a bit" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+          <input id="taskTitleInput" type="text" data-i18n-placeholder="egTask" placeholder="e.g. Lunch or Paint a bit" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
         </div>
       </div>
       <div class="grid grid-cols-2 gap-2">
         <div>
           <label data-i18n="rewardPtsLabel" class="block text-xs font-bold mb-1 opacity-80">Reward (+ pts)</label>
-          <input id="taskPointsInput" type="number" min="1" value="15" class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none" />
+          <input id="taskPointsInput" type="number" min="1" value="15" class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none">
         </div>
         <div>
           <label data-i18n="penaltyPtsLabel" class="block text-xs font-bold mb-1 opacity-80">Penalty if Rejected (pts)</label>
-          <input id="taskPenaltyInput" type="number" min="0" value="5" class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none" />
+          <input id="taskPenaltyInput" type="number" min="0" value="5" class="w-full px-3.5 py-2.5 rounded-2xl themed-input font-bold text-sm focus:outline-none">
         </div>
       </div>
       <div class="surface-soft rounded-2xl p-3 space-y-2">
@@ -1646,7 +1675,7 @@
           </div>
           <button type="button" onclick="setScheduledTimePreset('')" data-i18n="clearTimeBtn" class="text-[11px] font-bold themed-highlight-text underline cursor-pointer">Clear time</button>
         </div>
-        <input id="taskScheduledTimeInput" type="time" class="w-full px-3.5 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none" />
+        <input id="taskScheduledTimeInput" type="time" class="w-full px-3.5 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none">
       </div>
       <div class="surface-soft rounded-2xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between">
@@ -1658,13 +1687,14 @@
             <div id="requireProofDesc" class="text-[11px] opacity-70">Must attach photo or short video</div>
           </div>
           <button type="button" id="taskRequireProofToggle" onclick="toggleTaskProofSwitch()" role="switch" aria-checked="false"
+            aria-label="Require proof"
             class="w-12 h-7 rounded-full themed-toggle-off p-1 transition-colors flex items-center cursor-pointer">
             <span id="taskRequireProofKnob" class="w-5 h-5 rounded-full bg-white shadow-xs transition-transform"></span>
           </button>
         </div>
         <div id="taskProofHintWrapper" class="hidden pt-1">
           <label data-i18n="whatProofLabel" class="block text-[11px] font-bold mb-1 opacity-80">What proof is needed?</label>
-          <input id="taskProofHintInput" type="text" data-i18n-placeholder="egProof" placeholder="e.g. Photo / Screenshot or 5 sec video" class="w-full px-3 py-2 rounded-xl themed-input font-semibold text-xs focus:outline-none" />
+          <input id="taskProofHintInput" type="text" data-i18n-placeholder="egProof" placeholder="e.g. Photo / Screenshot or 5 sec video" class="w-full px-3 py-2 rounded-xl themed-input font-semibold text-xs focus:outline-none">
         </div>
       </div>
       <div class="flex items-center justify-between px-1">
@@ -1676,6 +1706,7 @@
           <div data-i18n="repeatableDesc" class="text-[11px] opacity-70">Easily reset task after approval</div>
         </div>
         <button type="button" id="taskRepeatableToggle" onclick="toggleTaskRepeatableSwitch()" role="switch" aria-checked="true"
+          aria-label="Make task repeatable"
           class="w-12 h-7 rounded-full themed-toggle-on p-1 transition-colors flex items-center cursor-pointer">
           <span id="taskRepeatableKnob" class="w-5 h-5 rounded-full bg-white shadow-xs translate-x-5 transition-transform"></span>
         </button>
@@ -1700,21 +1731,21 @@
       </div>
       <div>
         <label data-i18n="selectMediaLabel" class="block text-xs font-bold mb-1.5 opacity-80">Select Photo or Short Video (max ~5 sec)</label>
-        <label class="w-full py-4 px-3 rounded-2xl border-2 border-dashed flex flex-col items-center justify-center gap-1 cursor-pointer hover:opacity-90 transition" style="border-color: var(--accent-highlight);">
+        <label class="themed-highlight-border w-full py-4 px-3 rounded-2xl border-2 border-dashed flex flex-col items-center justify-center gap-1 cursor-pointer hover:opacity-90 transition">
           <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-camera"></use></svg>
           <span id="proofFileLabelText" data-i18n="tapChooseMedia" class="text-xs font-bold">Tap to choose photo or short video</span>
           <span data-i18n="mediaHint" class="text-[10px] opacity-65">Images auto-compress • Keep videos short (3–5s)</span>
-          <input id="proofFileInput" type="file" accept="image/*,video/*" class="hidden" onchange="handleProofFileSelected(event)" />
+          <input id="proofFileInput" type="file" accept="image/*,video/*" class="hidden" onchange="handleProofFileSelected(event)">
         </label>
       </div>
       <div id="proofPreviewContainer" class="hidden rounded-2xl overflow-hidden border surface-soft p-2 text-center">
-        <img id="proofImagePreview" src="" alt="Proof preview" class="hidden max-h-48 mx-auto rounded-xl object-contain" />
+        <img id="proofImagePreview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Proof preview" class="hidden max-h-48 mx-auto rounded-xl object-contain">
         <video id="proofVideoPreview" controls playsinline class="hidden max-h-48 mx-auto rounded-xl"></video>
         <div id="proofFileMetaText" class="text-[11px] font-bold opacity-75 mt-1.5"></div>
       </div>
       <div>
         <label data-i18n="optionalNoteLabel" class="block text-xs font-bold mb-1 opacity-80">Optional Note for Owner</label>
-        <input id="proofBunnyNoteInput" type="text" placeholder="e.g. All done!" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none" />
+        <input id="proofBunnyNoteInput" type="text" placeholder="e.g. All done!" class="w-full px-4 py-2.5 rounded-2xl themed-input font-semibold text-sm focus:outline-none">
       </div>
       <button type="button" onclick="confirmSubmitProof()" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
         <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-clock"></use></svg>
@@ -1743,18 +1774,18 @@
           <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-sparkle"></use></svg>
           <span data-i18n="noAttachmentNotice">No attachment required for this task</span>
         </div>
-        <img id="reviewImageDisplay" src="" alt="Submitted proof" onclick="openFullscreenImage(this.src)" class="hidden max-h-60 mx-auto rounded-xl object-contain cursor-zoom-in" />
+        <img id="reviewImageDisplay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Submitted proof" onclick="openFullscreenImage(this.src)" class="hidden max-h-60 mx-auto rounded-xl object-contain cursor-zoom-in">
         <video id="reviewVideoDisplay" controls playsinline class="hidden max-h-60 mx-auto rounded-xl"></video>
         <div id="reviewTapZoomHint" data-i18n="tapZoomHint" class="hidden text-[10px] opacity-65 mt-1">Tap photo to view full screen</div>
       </div>
       <div class="grid grid-cols-2 gap-2.5">
         <div>
           <label data-i18n="acceptRewardLabel" class="block text-[11px] font-bold mb-1 opacity-80">Accept Reward (+ pts)</label>
-          <input id="reviewAcceptPointsInput" type="number" min="0" value="15" class="w-full px-3 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none" />
+          <input id="reviewAcceptPointsInput" type="number" min="0" value="15" class="w-full px-3 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none">
         </div>
         <div>
           <label data-i18n="rejectPenaltyLabel" class="block text-[11px] font-bold mb-1 opacity-80">Reject Penalty (- pts)</label>
-          <input id="reviewRejectPenaltyInput" type="number" min="0" value="5" class="w-full px-3 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none" />
+          <input id="reviewRejectPenaltyInput" type="number" min="0" value="5" class="w-full px-3 py-2 rounded-xl themed-input font-bold text-sm focus:outline-none">
         </div>
       </div>
       <div class="grid grid-cols-2 gap-2.5 pt-1">
@@ -1766,12 +1797,12 @@
 
   <!-- MODAL 6: FULLSCREEN IMAGE -->
   <div id="fullscreenImageModal" onclick="closeModal('fullscreenImageModal')" class="fixed inset-0 bg-black/85 z-50 hidden flex items-center justify-center p-4 cursor-zoom-out">
-    <img id="fullscreenImageEl" src="" alt="Full screen proof" class="max-w-full max-h-full rounded-2xl shadow-2xl object-contain" />
+    <img id="fullscreenImageEl" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Full screen proof" class="max-w-full max-h-full rounded-2xl shadow-2xl object-contain">
   </div>
 
   <!-- MODAL 7: OWNER PIN -->
   <div id="pinModal" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4">
-    <div class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop">
+    <form autocomplete="off" onsubmit="event.preventDefault(); submitOwnerPin();" class="surface-card w-full max-w-sm rounded-[28px] p-6 space-y-4 animate-pop">
       <div class="flex items-center justify-between">
         <h3 class="text-lg font-bold flex items-center gap-2">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-lock"></use></svg>
@@ -1782,13 +1813,13 @@
       <p id="pinModalDesc" class="text-xs opacity-75">Enter this space's 4-digit Owner PIN.</p>
       <div>
         <label data-i18n="ownerPinLabel" class="block text-xs font-bold mb-1 opacity-80">4-Digit Owner PIN</label>
-        <input id="pinUnlockInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" class="w-full px-4 py-3 rounded-2xl themed-input font-bold text-center text-lg tracking-[0.5em] focus:outline-none" />
+        <input id="pinUnlockInput" name="owner_pin_entry" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="••••" class="pin-mask w-full px-4 py-3 rounded-2xl themed-input font-bold text-center text-lg tracking-[0.5em] focus:outline-none">
       </div>
-      <button type="button" onclick="submitOwnerPin()" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
+      <button type="submit" class="w-full py-3 rounded-2xl themed-accent-btn font-bold text-sm shadow-sm active:scale-98 transition cursor-pointer">
         <svg class="inline w-4 h-4 mr-1 align-[-3px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-crown"></use></svg>
         <span data-i18n="enterOwnerBtn">Enter Owner Mode</span>
       </button>
-    </div>
+    </form>
   </div>
 
   <!-- MODAL 8: NOTIFICATIONS CENTER -->
@@ -1855,6 +1886,6 @@
 
   <script type="module" src="./app.js"></script>
   <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "94408c3e2a324d2a94d0492c3503ccf8"}'></script><!-- End Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "94408c3e2a324d2a94d0492c3503ccf8"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

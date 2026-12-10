@@ -191,6 +191,7 @@ const I18N = {
     countryPlaceholder: 'Country (optional)',
     cityPlaceholder: 'City (optional)',
     saveTimeZoneBtn: 'Save time zone',
+    chooseTimeZone: 'Choose time zone',
     sharedSpaceCode: 'Shared Space Code',
     shareInviteDesc: 'Share your invite link or Room Code so your partner connects to this exact space.',
     copyInviteBtn: 'Copy Invite Link',
@@ -326,6 +327,7 @@ const I18N = {
     countryPlaceholder: 'País (opcional)',
     cityPlaceholder: 'Ciudad (opcional)',
     saveTimeZoneBtn: 'Guardar zona horaria',
+    chooseTimeZone: 'Elegí la zona horaria',
     sharedSpaceCode: 'Código del espacio compartido',
     shareInviteDesc: 'Compartí tu enlace de invitación o código para que tu pareja se conecte a este espacio.',
     copyInviteBtn: 'Copiar enlace de invitación',
@@ -685,7 +687,13 @@ function sanitizeRoomData(raw) {
     ...DEFAULT_ROOM_DATA,
     ...cleanParsed,
     animalType: resolvedAnimal,
-    tasks: Array.isArray(parsed.tasks) ? parsed.tasks : JSON.parse(JSON.stringify(EXAMPLE_TASKS)),
+    tasks: Array.isArray(parsed.tasks)
+      ? parsed.tasks.map(task => ({
+          ...task,
+          requireProof: task.requireProof === true || task.requireProof === 'true',
+          status: task.status || 'todo'
+        }))
+      : JSON.parse(JSON.stringify(EXAMPLE_TASKS)),
     rewards: Array.isArray(parsed.rewards) ? parsed.rewards : JSON.parse(JSON.stringify(EXAMPLE_REWARDS)),
     activity: Array.isArray(parsed.activity) ? parsed.activity : [],
     notifications: Array.isArray(parsed.notifications) ? parsed.notifications : [],
@@ -1755,6 +1763,13 @@ async function handleWelcomeCreate() {
     }
   }
 
+  const bunnyInput = document.getElementById('welcomeBunnyNameInput');
+  const ownerInput = document.getElementById('welcomeOwnerTitleInput');
+  const pinInput = document.getElementById('welcomeOwnerPinInput');
+  if (bunnyInput) bunnyInput.value = '';
+  if (ownerInput) ownerInput.value = '';
+  if (pinInput) pinInput.value = '';
+
   saveLocalRoomBackup(newCode, newSpaceData);
   state = newSpaceData;
   await connectToRoom(newCode, true);
@@ -1820,6 +1835,7 @@ async function connectToRoom(roomCode, startAsOwner = false) {
 
   currentAnimal = normalizeAnimalKey(state.animalType || currentAnimal);
   try { localStorage.setItem('bunnyPoints_animal', currentAnimal); } catch (e) {}
+  setLanguage(currentLanguage);
 
   saveLocalRoomBackup(roomCode, state);
   applyAnimalBranding();
@@ -1872,7 +1888,7 @@ async function connectToRoom(roomCode, startAsOwner = false) {
 }
 
 async function saveState() {
-  if (!activeRoomCode) return;
+  if (!activeRoomCode) return false;
   state.animalType = currentAnimal;
   const todayForSnapshot = getLocalDateKey();
   const realTasks = (state.tasks || []).filter(t => !t.isPlaceholder);
@@ -1892,10 +1908,17 @@ async function saveState() {
         ownerEmailPrefs: deleteField(),
         emailJsConfig: deleteField()
       });
+      return true;
     } catch (err) {
-      try { await setDoc(getRoomDocRef(activeRoomCode), { ...state }); } catch (e) {}
+      try {
+        await setDoc(getRoomDocRef(activeRoomCode), { ...state });
+        return true;
+      } catch (e) {
+        return false;
+      }
     }
   }
+  return true;
 }
 
 function leaveSpaceToWelcome() {
@@ -1946,6 +1969,7 @@ function submitOwnerPin() {
   const entered = document.getElementById('pinUnlockInput').value.trim();
   const expected = String(state.ownerPin || '1234');
   if (entered === expected) {
+    document.getElementById('pinUnlockInput').value = '';
     isOwnerMode = true;
     saveSavedRoleForRoom(activeRoomCode, true);
     if (currentUser && !state.ownerUid) {
@@ -2144,65 +2168,89 @@ const DAILY_ARTICLES = {
   dominants: [
     {
       title: 'How submissive are doms?',
+      esTitle: '¿Qué tan sumisos pueden ser los dominantes?',
       slug: 'how-submissive-are-doms',
-      summary: 'A dominant role can coexist with a submissive streak.'
+      summary: 'A dominant role can coexist with a submissive streak.',
+      esSummary: 'Un rol dominante puede convivir con una faceta sumisa.'
     },
     {
       title: 'Are cruel doms less caring?',
+      esTitle: '¿Los dominantes crueles son menos cariñosos?',
       slug: 'are-cruel-doms-less-caring',
-      summary: 'Doms who enjoy humiliation or pain praise their partners just as much.'
+      summary: 'Doms who enjoy humiliation or pain praise their partners just as much.',
+      esSummary: 'Los dominantes que disfrutan la humillación o el dolor elogian a sus parejas tanto como otros.'
     },
     {
       title: 'Who wants bruises after a BDSM scene?',
+      esTitle: '¿Quién quiere tener marcas después de una escena BDSM?',
       slug: 'who-wants-bruises-after-a-bdsm-scene',
-      summary: 'A look at who enjoys seeing marks after impact play.'
+      summary: 'A look at who enjoys seeing marks after impact play.',
+      esSummary: 'Una mirada a quién disfruta ver marcas después del juego de impacto.'
     },
     {
       title: 'Do submissives give their doms tasks?',
+      esTitle: '¿Los sumisos le asignan tareas a sus dominantes?',
       slug: 'do-subs-give-their-doms-tasks',
-      summary: 'Most task-setting flows from doms, but some subs write most of the tasks.'
+      summary: 'Most task-setting flows from doms, but some subs write most of the tasks.',
+      esSummary: 'La mayoría de las tareas las asignan los dominantes, pero algunos sumisos escriben la mayoría.'
     },
     {
       title: 'Dom vs Sub Hotwife Kink: How the Two Sides Differ',
+      esTitle: 'Kink de hotwife dominante vs. sumiso: diferencias',
       slug: 'dominant-vs-submissive-hotwife-profile',
-      summary: 'How dominant- and submissive-identifying people approach this kink.'
+      summary: 'How dominant- and submissive-identifying people approach this kink.',
+      esSummary: 'Cómo abordan este kink las personas que se identifican como dominantes o sumisas.'
     },
     {
       title: 'Do dominant-identifying people prefer FFM or MMF threesomes?',
+      esTitle: '¿Los dominantes prefieren tríos FFM o MMF?',
       slug: 'dominant-identifying-people-prefer-ffm-or-mmf-threesomes',
-      summary: 'A comparison of preferences across role groups.'
+      summary: 'A comparison of preferences across role groups.',
+      esSummary: 'Una comparación de preferencias entre distintos grupos de roles.'
     }
   ],
   submissives: [
     {
       title: 'How restrained do subs want to be?',
+      esTitle: '¿Hasta qué punto quieren estar atados los sumisos?',
       slug: 'how-restrained-do-subs-want-to-be',
-      summary: 'What submissive-identifying people prefer from restraint.'
+      summary: 'What submissive-identifying people prefer from restraint.',
+      esSummary: 'Qué prefieren de la restricción las personas que se identifican como sumisas.'
     },
     {
       title: 'Do subs want to be praised or degraded?',
+      esTitle: '¿Los sumisos quieren elogios o humillación?',
       slug: 'do-subs-want-to-be-praised-or-degraded',
-      summary: 'Praise and degradation can be separate preferences.'
+      summary: 'Praise and degradation can be separate preferences.',
+      esSummary: 'Los elogios y la humillación pueden ser preferencias distintas.'
     },
     {
       title: 'Do subs want to initiate?',
+      esTitle: '¿Los sumisos quieren tomar la iniciativa?',
       slug: 'do-subs-want-to-initiate',
-      summary: 'What submissive-identifying quiz takers say about making the first move.'
+      summary: 'What submissive-identifying quiz takers say about making the first move.',
+      esSummary: 'Qué dicen las personas sumisas sobre dar el primer paso.'
     },
     {
       title: 'How do people react to pain in BDSM?',
+      esTitle: '¿Cómo reaccionan las personas al dolor en BDSM?',
       slug: 'how-do-people-react-to-pain-in-bdsm',
-      summary: 'Many submissives especially often choose surrender.'
+      summary: 'Many submissives especially often choose surrender.',
+      esSummary: 'Muchas personas sumisas suelen elegir la entrega.'
     },
     {
       title: 'Are self-described submissives comfortable saying no?',
+      esTitle: '¿Las personas sumisas se sienten cómodas diciendo que no?',
       slug: 'are-submissives-comfortable-saying-no',
-      summary: 'Many subs feel comfortable saying no directly.'
+      summary: 'Many subs feel comfortable saying no directly.',
+      esSummary: 'Muchas personas sumisas se sienten cómodas diciendo que no directamente.'
     },
     {
       title: 'Who wants the additional-partner seat in cuckolding?',
+      esTitle: '¿Quién quiere ocupar el lugar de pareja adicional en el cuckolding?',
       slug: 'who-wants-the-additional-partner-seat-in-cuckolding',
-      summary: 'The seat was least popular with submissive-identifying quiz takers.'
+      summary: 'The seat was least popular with submissive-identifying quiz takers.',
+      esSummary: 'Ese rol fue el menos popular entre las personas que se identifican como sumisas.'
     }
   ]
 };
@@ -2218,10 +2266,10 @@ function renderArticleLink(article) {
 
   const title = document.createElement('span');
   title.className = 'block text-base font-bold leading-snug';
-  title.textContent = article.title;
+  title.textContent = currentLanguage === 'es' ? article.esTitle : article.title;
   const summary = document.createElement('span');
   summary.className = 'block text-sm opacity-75 leading-relaxed mt-2';
-  summary.textContent = article.summary;
+  summary.textContent = currentLanguage === 'es' ? article.esSummary : article.summary;
   link.append(title, summary);
   return link;
 }
@@ -2671,7 +2719,7 @@ async function resetTaskToTodo(taskId) {
 }
 
 async function handleBunnyTaskAction(taskId) {
-  const task = state.tasks.find(t => t.id === taskId);
+  const task = (state.tasks || []).find(t => String(t.id) === String(taskId));
   if (!task) return;
 
   if (task.isPlaceholder) {
@@ -2679,7 +2727,9 @@ async function handleBunnyTaskAction(taskId) {
     return;
   }
 
-  if (task.status !== 'todo' && task.status !== 'rejected') return;
+  const status = task.status || 'todo';
+  if (status !== 'todo' && status !== 'rejected') return;
+  task.status = status;
 
   if (!task.requireProof) {
     task.status = 'review';
@@ -2920,6 +2970,13 @@ function openFullscreenImage(src) {
   document.getElementById('fullscreenImageModal').classList.remove('hidden');
 }
 
+function clearTaskProofData(task) {
+  delete task.proofDataUrl;
+  delete task.proofMediaType;
+  delete task.proofNote;
+  delete task.submittedAt;
+}
+
 async function handleOwnerAcceptTask() {
   if (!isOwnerMode) return;
   const task = state.tasks.find(t => t.id === activeReviewTaskId);
@@ -2938,8 +2995,7 @@ async function handleOwnerAcceptTask() {
 
   task.status = 'approved';
   task.completedDate = getLocalDateKey();
-  task.proofDataUrl = '';
-  task.proofMediaType = '';
+  clearTaskProofData(task);
 
   const acceptBody = t(
     `${getDisplayPartnerName()} accepted "${task.title}" and rewarded +${awarded} ${brandName}! New balance: ${state.points} pts.`,
@@ -2949,7 +3005,11 @@ async function handleOwnerAcceptTask() {
   dispatchRolePushNotification('bunny', 'tasks', t(`Task Approved: +${awarded} ${brandName}!`, `¡Tarea aprobada: +${awarded} ${brandName}!`), acceptBody);
 
   closeModal('reviewTaskModal');
-  await saveState();
+  const saved = await saveState();
+  if (!saved) {
+    showToast(t('Approved locally, but the proof could not be deleted from Firebase', 'Aprobada localmente, pero no se pudo borrar la prueba de Firebase'));
+    return;
+  }
   showToast(t(`Approved! +${awarded} ${brandName} awarded to ${getDisplayUserName()} 🎉`, `¡Aprobada! +${awarded} ${brandName} para ${getDisplayUserName()} 🎉`));
 }
 
@@ -2978,10 +3038,7 @@ async function handleOwnerRejectTask() {
   });
 
   task.status = 'rejected';
-  task.proofDataUrl = '';
-  task.proofMediaType = '';
-  task.proofNote = '';
-  task.submittedAt = '';
+  clearTaskProofData(task);
 
   const rejectTitle = penalty > 0
     ? t(`Task Rejected (-${penalty} pts)`, `Tarea rechazada (-${penalty} pts)`)
@@ -2994,7 +3051,11 @@ async function handleOwnerRejectTask() {
   dispatchRolePushNotification('bunny', 'tasks', rejectTitle, rejectBody);
 
   closeModal('reviewTaskModal');
-  await saveState();
+  const saved = await saveState();
+  if (!saved) {
+    showToast(t('Rejected locally, but the proof could not be deleted from Firebase', 'Rechazada localmente, pero no se pudo borrar la prueba de Firebase'));
+    return;
+  }
   showToast(penalty > 0
     ? t(`Rejected (-${penalty} pts). ${getDisplayUserName()} can redo it`, `Rechazada (-${penalty} pts). ${getDisplayUserName()} puede rehacerla`)
     : t(`Rejected—${getDisplayUserName()} can redo the task`, `Rechazada—${getDisplayUserName()} puede rehacer la tarea`)
